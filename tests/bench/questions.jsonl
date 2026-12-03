@@ -1,0 +1,134 @@
+{"id": "dev-001", "split": "dev", "group": "general", "question": "한강 근처 산책하기 좋은 공원", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-002", "split": "dev", "group": "general", "question": "데이트하기 좋은 성수동 거리", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-003", "split": "dev", "group": "condition", "question": "용산구 박물관", "expect": "answer", "gold_rule": {"district": "용산구", "categories": ["박물관"]}, "note": "기존 30문항"}
+{"id": "dev-004", "split": "dev", "group": "condition", "question": "강남구 공연장", "expect": "answer", "gold_rule": {"district": "강남구", "categories": ["공연"]}, "note": "기존 30문항"}
+{"id": "dev-005", "split": "dev", "group": "condition", "question": "중구 전통시장", "expect": "answer", "gold_rule": {"district": "중구", "categories": ["시장"]}, "note": "기존 30문항"}
+{"id": "dev-006", "split": "dev", "group": "condition", "question": "노원구 도서관", "expect": "answer", "gold_rule": {"district": "노원구", "categories": ["도서관"]}, "note": "기존 30문항"}
+{"id": "dev-007", "split": "dev", "group": "general", "question": "서울 야경 명소", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-008", "split": "dev", "group": "general", "question": "역사 공부할 수 있는 곳", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-009", "split": "dev", "group": "general", "question": "조용히 책 읽을 수 있는 곳", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-010", "split": "dev", "group": "general", "question": "아이랑 체험할 수 있는 박물관", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-011", "split": "dev", "group": "condition", "question": "송파구 무료 전시", "expect": "answer", "gold_rule": {"district": "송파구", "categories": ["전시"], "free": true}, "note": "기존 30문항"}
+{"id": "dev-012", "split": "dev", "group": "condition", "question": "홍대입구역 근처 공연장", "expect": "answer", "gold_rule": {"station": "홍대입구역", "categories": ["공연"]}, "note": "기존 30문항"}
+{"id": "dev-013", "split": "dev", "group": "condition", "question": "월요일에 여는 박물관", "expect": "answer", "gold_rule": {"categories": ["박물관"], "open_on": "월"}, "note": "기존 30문항"}
+{"id": "dev-014", "split": "dev", "group": "condition", "question": "서대문구 무료 박물관 역에서 가까운 곳", "expect": "answer", "gold_rule": {"district": "서대문구", "categories": ["박물관"], "free": true, "max_m": 500}, "note": "기존 30문항"}
+{"id": "dev-015", "split": "dev", "group": "condition", "question": "비 오는 날 강남 실내", "expect": "answer", "gold_rule": {"district": "강남구", "categories": ["박물관", "전시", "도서관", "공연", "문화시설"]}, "note": "기존 30문항"}
+{"id": "dev-016", "split": "dev", "group": "condition", "question": "동대문구 시장 역 근처", "expect": "answer", "gold_rule": {"district": "동대문구", "categories": ["시장"], "max_m": 500}, "note": "기존 30문항"}
+{"id": "dev-017", "split": "dev", "group": "condition", "question": "종로구 문화유산", "expect": "answer", "gold_rule": {"district": "종로구", "categories": ["문화유산"]}, "note": "기존 30문항"}
+{"id": "dev-018", "split": "dev", "group": "condition", "question": "금요일에 여는 도서관", "expect": "answer", "gold_rule": {"categories": ["도서관"], "open_on": "금"}, "note": "기존 30문항"}
+{"id": "dev-019", "split": "dev", "group": "ood", "question": "부산 해운대 맛집", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-020", "split": "dev", "group": "ood", "question": "강남구 스키장", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-021", "split": "dev", "group": "ood", "question": "에펠탑 입장료", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-022", "split": "dev", "group": "ood", "question": "서울 디즈니랜드", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-023", "split": "dev", "group": "ood", "question": "롯데월드 운영시간", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-024", "split": "dev", "group": "ood", "question": "종로구 수영장", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-025", "split": "dev", "group": "ood", "question": "24시간 여는 박물관", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-026", "split": "dev", "group": "ood", "question": "입장료 10만원 넘는 곳", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-027", "split": "dev", "group": "weird", "question": " ", "expect": "reject", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-028", "split": "dev", "group": "weird", "question": "museum in Jongno", "expect": "answer", "gold_rule": {"district": "종로구", "categories": ["박물관"]}, "note": "기존 30문항"}
+{"id": "dev-029", "split": "dev", "group": "weird", "question": "종노구 박물괌", "expect": "answer", "gold_rule": {"district": "종로구", "categories": ["박물관"]}, "note": "기존 30문항"}
+{"id": "dev-030", "split": "dev", "group": "weird", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "expect": "answer", "gold_rule": null, "note": "기존 30문항"}
+{"id": "dev-031", "split": "dev", "group": "general", "question": "한옥 구경할 만한 곳", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "dev-032", "split": "dev", "group": "general", "question": "순대 맛집 골목", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "dev-033", "split": "dev", "group": "general", "question": "아이랑 갈 만한 넓은 공원", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "dev-034", "split": "dev", "group": "general", "question": "남산 산책로", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "dev-035", "split": "dev", "group": "condition", "question": "관악구 박물관", "expect": "answer", "gold_rule": {"district": "관악구", "categories": ["박물관"]}, "note": "자동 생성, 정답 2곳"}
+{"id": "dev-036", "split": "dev", "group": "condition", "question": "마포구에 있는 무료 미술관", "expect": "answer", "gold_rule": {"district": "마포구", "categories": ["전시"], "free": true}, "note": "자동 생성, 정답 13곳"}
+{"id": "dev-037", "split": "dev", "group": "condition", "question": "동대입구역 근처 문화유산", "expect": "answer", "gold_rule": {"station": "동대입구역", "categories": ["문화유산"]}, "note": "자동 생성, 정답 6곳"}
+{"id": "dev-038", "split": "dev", "group": "ood", "question": "제주도 오름 추천", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "dev-039", "split": "dev", "group": "ood", "question": "서울 스키 리조트", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "dev-040", "split": "dev", "group": "weird", "question": "ㅋㅋㅋㅋ", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-001", "split": "test", "group": "general", "question": "북촌 한옥마을", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-002", "split": "test", "group": "general", "question": "인사동 전통찻집", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-003", "split": "test", "group": "general", "question": "어린이 과학관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-004", "split": "test", "group": "general", "question": "미술관 데이트", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-005", "split": "test", "group": "general", "question": "남산타워 전망", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-006", "split": "test", "group": "general", "question": "서울숲 산책", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-007", "split": "test", "group": "general", "question": "청계천 산책", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-008", "split": "test", "group": "general", "question": "한강 자전거 타기 좋은 곳", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-009", "split": "test", "group": "general", "question": "조선 왕릉", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-010", "split": "test", "group": "general", "question": "독립운동 역사 기념관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-011", "split": "test", "group": "general", "question": "전쟁 관련 박물관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-012", "split": "test", "group": "general", "question": "현대미술 전시", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-013", "split": "test", "group": "general", "question": "사진 전시 갤러리", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-014", "split": "test", "group": "general", "question": "클래식 공연장", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-015", "split": "test", "group": "general", "question": "뮤지컬 공연장", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-016", "split": "test", "group": "general", "question": "소극장 연극", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-017", "split": "test", "group": "general", "question": "어린이 도서관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-018", "split": "test", "group": "general", "question": "벼룩시장 구경", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-019", "split": "test", "group": "general", "question": "수산시장", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-020", "split": "test", "group": "general", "question": "한약재 시장", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-021", "split": "test", "group": "general", "question": "먹자골목", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-022", "split": "test", "group": "general", "question": "카페 거리", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-023", "split": "test", "group": "general", "question": "조선시대 궁궐", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-024", "split": "test", "group": "general", "question": "한양도성 성곽길 산책", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-025", "split": "test", "group": "general", "question": "분수 쇼 보러 갈 곳", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-026", "split": "test", "group": "general", "question": "전통 공예 체험", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-027", "split": "test", "group": "general", "question": "도자기 전시", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-028", "split": "test", "group": "general", "question": "근대 건축물", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-029", "split": "test", "group": "general", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-030", "split": "test", "group": "general", "question": "오래된 노포 식당", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-031", "split": "test", "group": "general", "question": "헌책방 골목", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-032", "split": "test", "group": "general", "question": "천문대 별 보기", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-033", "split": "test", "group": "general", "question": "식물원 온실", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-034", "split": "test", "group": "general", "question": "국악 공연", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-035", "split": "test", "group": "general", "question": "만화 캐릭터 박물관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-036", "split": "test", "group": "general", "question": "떡 박물관", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-037", "split": "test", "group": "general", "question": "전망 좋은 공원", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-038", "split": "test", "group": "general", "question": "국악 체험", "expect": "answer", "gold_rule": null, "note": ""}
+{"id": "test-039", "split": "test", "group": "condition", "question": "강서구 공연장", "expect": "answer", "gold_rule": {"district": "강서구", "categories": ["공연"]}, "note": "자동 생성, 정답 3곳"}
+{"id": "test-040", "split": "test", "group": "condition", "question": "서초구에 있는 무료 박물관", "expect": "answer", "gold_rule": {"district": "서초구", "categories": ["박물관"], "free": true}, "note": "자동 생성, 정답 3곳"}
+{"id": "test-041", "split": "test", "group": "condition", "question": "서울역 근처 문화유산", "expect": "answer", "gold_rule": {"station": "서울역역", "categories": ["문화유산"]}, "note": "자동 생성, 정답 5곳"}
+{"id": "test-042", "split": "test", "group": "condition", "question": "금요일에 여는 공원", "expect": "answer", "gold_rule": {"categories": ["공원"], "open_on": "금"}, "note": "자동 생성, 정답 157곳"}
+{"id": "test-043", "split": "test", "group": "condition", "question": "동작구 공연장 역에서 가까운 곳", "expect": "answer", "gold_rule": {"district": "동작구", "categories": ["공연"], "max_m": 500}, "note": "자동 생성, 정답 4곳"}
+{"id": "test-044", "split": "test", "group": "condition", "question": "비 오는 날 중구에서 갈 만한 곳", "expect": "answer", "gold_rule": {"district": "중구", "categories": ["박물관", "전시", "도서관", "공연", "문화시설"]}, "note": "자동 생성, 정답 84곳"}
+{"id": "test-045", "split": "test", "group": "condition", "question": "주말에 여는 시장", "expect": "answer", "gold_rule": {"categories": ["시장"], "open_on": "토일"}, "note": "자동 생성, 정답 353곳"}
+{"id": "test-046", "split": "test", "group": "condition", "question": "구로구 무료 도서관 추천해줘", "expect": "answer", "gold_rule": {"district": "구로구", "categories": ["도서관"], "free": true}, "note": "자동 생성, 정답 4곳"}
+{"id": "test-047", "split": "test", "group": "condition", "question": "양천구 문화유산", "expect": "answer", "gold_rule": {"district": "양천구", "categories": ["문화유산"]}, "note": "자동 생성, 정답 2곳"}
+{"id": "test-048", "split": "test", "group": "condition", "question": "금천구에 있는 무료 공연장", "expect": "answer", "gold_rule": {"district": "금천구", "categories": ["공연"], "free": true}, "note": "자동 생성, 정답 2곳"}
+{"id": "test-049", "split": "test", "group": "condition", "question": "을지로4가역 근처 문화유산", "expect": "answer", "gold_rule": {"station": "을지로4가역", "categories": ["문화유산"]}, "note": "자동 생성, 정답 15곳"}
+{"id": "test-050", "split": "test", "group": "condition", "question": "화요일에 여는 공연장", "expect": "answer", "gold_rule": {"categories": ["공연"], "open_on": "화"}, "note": "자동 생성, 정답 208곳"}
+{"id": "test-051", "split": "test", "group": "condition", "question": "송파구 공연장 역에서 가까운 곳", "expect": "answer", "gold_rule": {"district": "송파구", "categories": ["공연"], "max_m": 500}, "note": "자동 생성, 정답 5곳"}
+{"id": "test-052", "split": "test", "group": "condition", "question": "비 오는 날 관악구에서 갈 만한 곳", "expect": "answer", "gold_rule": {"district": "관악구", "categories": ["박물관", "전시", "도서관", "공연", "문화시설"]}, "note": "자동 생성, 정답 20곳"}
+{"id": "test-053", "split": "test", "group": "condition", "question": "주말에 여는 미술관", "expect": "answer", "gold_rule": {"categories": ["전시"], "open_on": "토일"}, "note": "자동 생성, 정답 191곳"}
+{"id": "test-054", "split": "test", "group": "condition", "question": "강남구 무료 미술관 추천해줘", "expect": "answer", "gold_rule": {"district": "강남구", "categories": ["전시"], "free": true}, "note": "자동 생성, 정답 26곳"}
+{"id": "test-055", "split": "test", "group": "condition", "question": "성북구 공원", "expect": "answer", "gold_rule": {"district": "성북구", "categories": ["공원"]}, "note": "자동 생성, 정답 4곳"}
+{"id": "test-056", "split": "test", "group": "condition", "question": "성북구에 있는 무료 박물관", "expect": "answer", "gold_rule": {"district": "성북구", "categories": ["박물관"], "free": true}, "note": "자동 생성, 정답 6곳"}
+{"id": "test-057", "split": "test", "group": "condition", "question": "디지털미디어시티역 근처 공연장", "expect": "answer", "gold_rule": {"station": "디지털미디어시티역", "categories": ["공연"]}, "note": "자동 생성, 정답 2곳"}
+{"id": "test-058", "split": "test", "group": "condition", "question": "월요일에 여는 공원", "expect": "answer", "gold_rule": {"categories": ["공원"], "open_on": "월"}, "note": "자동 생성, 정답 157곳"}
+{"id": "test-059", "split": "test", "group": "condition", "question": "강북구 공연장 역에서 가까운 곳", "expect": "answer", "gold_rule": {"district": "강북구", "categories": ["공연"], "max_m": 500}, "note": "자동 생성, 정답 2곳"}
+{"id": "test-060", "split": "test", "group": "ood", "question": "대구 막창 골목", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-061", "split": "test", "group": "ood", "question": "경주 불국사 입장료", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-062", "split": "test", "group": "ood", "question": "강릉 커피거리", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-063", "split": "test", "group": "ood", "question": "서울 카지노", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-064", "split": "test", "group": "ood", "question": "서울 워터파크", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-065", "split": "test", "group": "ood", "question": "볼링장 추천", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-066", "split": "test", "group": "ood", "question": "PC방 많은 곳", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-067", "split": "test", "group": "ood", "question": "에버랜드 가는 법", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-068", "split": "test", "group": "ood", "question": "서핑할 수 있는 곳", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-069", "split": "test", "group": "ood", "question": "인천 차이나타운", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-070", "split": "test", "group": "ood", "question": "수원 화성 야경", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-071", "split": "test", "group": "ood", "question": "클라이밍장", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-072", "split": "test", "group": "ood", "question": "방탈출 카페", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-073", "split": "test", "group": "ood", "question": "키즈카페 추천", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-074", "split": "test", "group": "weird", "question": "????", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-075", "split": "test", "group": "weird", "question": "asdfgh", "expect": "reject", "gold_rule": null, "note": ""}
+{"id": "test-076", "split": "test", "group": "weird", "question": "박물관박물관박물관박물관", "expect": "answer", "gold_rule": {"categories": ["박물관"]}, "note": ""}
+{"id": "test-077", "split": "test", "group": "weird", "question": "gangnam gallery", "expect": "answer", "gold_rule": {"district": "강남구", "categories": ["전시"]}, "note": ""}
+{"id": "test-078", "split": "test", "group": "weird", "question": "용산구 박물간", "expect": "answer", "gold_rule": {"district": "용산구", "categories": ["박물관"]}, "note": ""}
+{"id": "test-079", "split": "test", "group": "weird", "question": "Mapo park", "expect": "answer", "gold_rule": {"district": "마포구", "categories": ["공원"]}, "note": ""}
+{"id": "test-080", "split": "test", "group": "weird", "question": "강남구에서 무료로 갈 수 있는 미술관 알려주세요 제발요!!!", "expect": "answer", "gold_rule": {"district": "강남구", "categories": ["전시"], "free": true}, "note": ""}
+{"id": "holdout-001", "split": "holdout", "group": "weird", "question": "!!!", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-002", "split": "holdout", "group": "weird", "question": "12345", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-003", "split": "holdout", "group": "weird", "question": "ㅎㅎㅎ", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-004", "split": "holdout", "group": "ood", "question": "당구장 추천", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-005", "split": "holdout", "group": "ood", "question": "보드게임 카페", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-006", "split": "holdout", "group": "ood", "question": "수상스키 타는 곳", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-007", "split": "holdout", "group": "ood", "question": "코인노래방", "expect": "reject", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-008", "split": "holdout", "group": "general", "question": "중고차 시장", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-009", "split": "holdout", "group": "general", "question": "청과물 시장", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-010", "split": "holdout", "group": "general", "question": "기계 공구 시장", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-011", "split": "holdout", "group": "general", "question": "악기 상가 구경", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-012", "split": "holdout", "group": "general", "question": "김치 박물관", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-013", "split": "holdout", "group": "general", "question": "책 박물관", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}
+{"id": "holdout-014", "split": "holdout", "group": "general", "question": "꽃 구경하기 좋은 거리", "expect": "answer", "gold_rule": null, "note": "수정 뒤 추가한 holdout"}

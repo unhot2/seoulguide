@@ -1,0 +1,10 @@
+{
+  "documents": 2266,
+  "bm25_build_s": 12.33,
+  "e5_build_s": 167.61,
+  "e5_model": "intfloat/multilingual-e5-small",
+  "e5_size_mb": 493.3,
+  "ko_build_s": 195.3,
+  "ko_model": "jhgan/ko-sroberta-multitask",
+  "ko_size_mb": 443.2
+}

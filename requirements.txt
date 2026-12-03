@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+chromadb>=0.5
+sentence-transformers>=3.0
+kiwipiepy>=0.20  # 질문 핵심어 추출(형태소 분석)
+# LLM 설명: 기본 Ollama(로컬, 별도 설치)는 추가 패키지 불필요. LLM_PROVIDER=anthropic 일 때만 아래 주석을 푼다.
+# anthropic>=0.70
+# 벤치마크(tests/bench) 용
+rank_bm25
+matplotlib
+# ingest/build_places.py 용
+pandas
+numpy

@@ -1,0 +1,2140 @@
+[
+  {
+    "no": 1,
+    "group": "A",
+    "question": "한강 근처 산책하기 좋은 공원",
+    "status": 200,
+    "answer": "공원 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 19곳이에요.)",
+    "filters": {
+      "카테고리": "공원"
+    },
+    "total_matched": 19,
+    "places": [
+      {
+        "id": "P00420",
+        "name": "하늘공원(월드컵공원내)",
+        "category": "공원",
+        "sub_category": "공원/광장",
+        "district": "마포구",
+        "address": "서울특별시 마포구 하늘공원로 95",
+        "fee": "무료 무료",
+        "is_free": true,
+        "hours": "월별 운영시간 상이 (하단 공원소개 내용 참조)",
+        "closed_days": "",
+        "nearest_subway": "월드컵경기장(성산)역",
+        "nearest_subway_m": 1116,
+        "approx_location": false
+      },
+      {
+        "id": "P00368",
+        "name": "염창근린공원",
+        "category": "공원",
+        "sub_category": "",
+        "district": "강서구",
+        "address": "서울특별시 강서구 염창동 산24-1",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "증미역",
+        "nearest_subway_m": 682,
+        "approx_location": false
+      },
+      {
+        "id": "P00435",
+        "name": "달맞이근린공원",
+        "category": "공원",
+        "sub_category": "",
+        "district": "성동구",
+        "address": "서울특별시 성동구 옥수동 산1-1",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "옥수역",
+        "nearest_subway_m": 350,
+        "approx_location": false
+      },
+      {
+        "id": "P00467",
+        "name": "불광근린공원",
+        "category": "공원",
+        "sub_category": "",
+        "district": "은평구",
+        "address": "서울특별시 은평구 불광동 산33-1",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "독바위역",
+        "nearest_subway_m": 273,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.864,
+      0.8582,
+      0.8581,
+      0.8574
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 3,
+      "verdict": null,
+      "memo": "'한강'을 핵심어로 써서 설명에 한강이 나오는 공원 19곳으로 좁힘. 하늘공원·염창·달맞이는 한강변, 불광근린공원은 거리가 멂"
+    }
+  },
+  {
+    "no": 2,
+    "group": "A",
+    "question": "데이트하기 좋은 성수동 거리",
+    "status": 200,
+    "answer": "성수동(성동구), 거리/상권 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "동": "성수동(성동구)",
+      "카테고리": "거리/상권"
+    },
+    "total_matched": 4,
+    "places": [
+      {
+        "id": "P00056",
+        "name": "김가네순대국",
+        "category": "거리/상권",
+        "sub_category": "",
+        "district": "성동구",
+        "address": "서울시 성동구 성수2가1동 일대",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "성수역",
+        "nearest_subway_m": 553,
+        "approx_location": true
+      },
+      {
+        "id": "P00055",
+        "name": "30년전통마장동먹자골목",
+        "category": "거리/상권",
+        "sub_category": "",
+        "district": "성동구",
+        "address": "서울시 성동구 마장동 일대",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "왕십리(성동구청)역",
+        "nearest_subway_m": 704,
+        "approx_location": true
+      },
+      {
+        "id": "P00057",
+        "name": "로데오거리",
+        "category": "거리/상권",
+        "sub_category": "",
+        "district": "성동구",
+        "address": "서울시 성동구 용답동 일대",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "장한평역",
+        "nearest_subway_m": 887,
+        "approx_location": true
+      },
+      {
+        "id": "P00058",
+        "name": "장안평자동차용품거리",
+        "category": "거리/상권",
+        "sub_category": "",
+        "district": "성동구",
+        "address": "서울시 성동구 용답동 일대",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "장한평역",
+        "nearest_subway_m": 887,
+        "approx_location": true
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.7917,
+      0.8203,
+      0.8171,
+      0.7988
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 1,
+      "verdict": null,
+      "memo": "'성수동'을 동 이름으로 인식해 성동구로 좁힘. 1위 김가네순대국(성수2가1동)만 성수동. 성동구 거리/상권 데이터가 4곳뿐이라 한계"
+    }
+  },
+  {
+    "no": 3,
+    "group": "A",
+    "question": "용산구 박물관",
+    "status": 200,
+    "answer": "용산구, 박물관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 11곳이에요.)",
+    "filters": {
+      "자치구": "용산구",
+      "카테고리": "박물관"
+    },
+    "total_matched": 11,
+    "places": [
+      {
+        "id": "P01535",
+        "name": "한익환서울아트박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "용산구",
+        "address": "서울특별시 용산구 한남대로 108",
+        "fee": "상설: 무료, 기획: 무료, 체험료 :무료 &유료",
+        "is_free": false,
+        "hours": "10:00-18:00",
+        "closed_days": "일, 월, 법정 공휴일",
+        "nearest_subway": "한강진역",
+        "nearest_subway_m": 365,
+        "approx_location": false
+      },
+      {
+        "id": "P01526",
+        "name": "국립한글박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "용산구",
+        "address": "서울 용산구 용산동6가 412-6",
+        "fee": "",
+        "is_free": false,
+        "hours": "10:00-18:00",
+        "closed_days": "1월 1일, 설날, 추석",
+        "nearest_subway": "이촌(국립중앙박물관)역",
+        "nearest_subway_m": 593,
+        "approx_location": false
+      },
+      {
+        "id": "P01531",
+        "name": "식민지역사박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "용산구",
+        "address": "서울특별시 용산구 청파로47다길 27",
+        "fee": "일반인 3000원 청소년(8세~18세) 1500원",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매주 월요일, 1월 1일, 5월 1일, 설날, 추석 연휴",
+        "nearest_subway": "숙대입구(갈월)역",
+        "nearest_subway_m": 438,
+        "approx_location": false
+      },
+      {
+        "id": "P01529",
+        "name": "숙명여자대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "용산구",
+        "address": "서울특별시 용산구 청파로47길 99",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~토 오전10시~오후5시 (일요일, 공휴일은 휴관)",
+        "closed_days": "주말, 공휴일, 숙명여대 창학기념일(5월 22일)",
+        "nearest_subway": "숙대입구(갈월)역",
+        "nearest_subway_m": 578,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8369,
+      0.8316,
+      0.8311,
+      0.83
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 4,
+    "group": "A",
+    "question": "강남구 공연장",
+    "status": 200,
+    "answer": "강남구, 공연 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 25곳이에요.)",
+    "filters": {
+      "자치구": "강남구",
+      "카테고리": "공연"
+    },
+    "total_matched": 25,
+    "places": [
+      {
+        "id": "P00152",
+        "name": "윤당아트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울 강남구 언주로 844 B1 윤당아트홀",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "압구정역",
+        "nearest_subway_m": 444,
+        "approx_location": false
+      },
+      {
+        "id": "P00135",
+        "name": "거암아트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울특별시 강남구 강남대로 652 SINSA SQUARE 4층 거암아트홀",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "신사역",
+        "nearest_subway_m": 355,
+        "approx_location": false
+      },
+      {
+        "id": "P00147",
+        "name": "세실아트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울 강남구 신사동 616-7",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "압구정역",
+        "nearest_subway_m": 328,
+        "approx_location": false
+      },
+      {
+        "id": "P00143",
+        "name": "삼익아트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울특별시 강남구 학동로 171 3층",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "연중무휴",
+        "nearest_subway": "학동역",
+        "nearest_subway_m": 140,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8602,
+      0.8549,
+      0.8534,
+      0.8531
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 5,
+    "group": "A",
+    "question": "중구 전통시장",
+    "status": 200,
+    "answer": "중구, 시장 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 34곳이에요.)",
+    "filters": {
+      "자치구": "중구",
+      "카테고리": "시장"
+    },
+    "total_matched": 34,
+    "places": [
+      {
+        "id": "P01955",
+        "name": "삼익패션타운",
+        "category": "시장",
+        "sub_category": "건물형",
+        "district": "중구",
+        "address": "서울특별시 서울특별시 중구 남대문시장8길 7 삼익패션타운",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "회현(남대문시장)역",
+        "nearest_subway_m": 140,
+        "approx_location": false
+      },
+      {
+        "id": "P01960",
+        "name": "신중앙시장",
+        "category": "시장",
+        "sub_category": "골목형",
+        "district": "중구",
+        "address": "서울특별시 서울특별시 중구 퇴계로85길 36 어울쉼터 3층",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "창신역",
+        "nearest_subway_m": 167,
+        "approx_location": false
+      },
+      {
+        "id": "P01954",
+        "name": "벨포스트 (舊에리어식스)",
+        "category": "시장",
+        "sub_category": "건물형",
+        "district": "중구",
+        "address": "서울특별시 서울특별시 중구 마장로 19 벨포스트 (舊에리어식스)",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "동대문역사문화공원역",
+        "nearest_subway_m": 378,
+        "approx_location": false
+      },
+      {
+        "id": "P01951",
+        "name": "방산시장",
+        "category": "시장",
+        "sub_category": "상점가",
+        "district": "중구",
+        "address": "서울특별시 서울특별시 중구 을지로33길 18-1 방산시장",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "을지로4가역",
+        "nearest_subway_m": 173,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8077,
+      0.8034,
+      0.8032,
+      0.8015
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 3,
+      "verdict": null,
+      "memo": "벨포스트(쇼핑몰형)는 '전통시장'과 거리가 있음 (수정 전과 같음)"
+    }
+  },
+  {
+    "no": 6,
+    "group": "A",
+    "question": "노원구 도서관",
+    "status": 200,
+    "answer": "노원구, 도서관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 11곳이에요.)",
+    "filters": {
+      "자치구": "노원구",
+      "카테고리": "도서관"
+    },
+    "total_matched": 11,
+    "places": [
+      {
+        "id": "P00606",
+        "name": "서울특별시교육청 노원평생학습관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "노원구",
+        "address": "서울 노원구 동일로204길 13 노원평생학습관",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 둘째?넷째 월요일, 일요일을 제외한 법정공휴일(공휴일과 일요일이 겹칠 경우 휴관)",
+        "nearest_subway": "하계역",
+        "nearest_subway_m": 252,
+        "approx_location": false
+      },
+      {
+        "id": "P00607",
+        "name": "월계도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "노원구",
+        "address": "서울특별시 노원구 월계로 319",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매주 월요일 및 법정공휴일",
+        "nearest_subway": "월계역",
+        "nearest_subway_m": 435,
+        "approx_location": false
+      },
+      {
+        "id": "P00601",
+        "name": "노원중앙도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "노원구",
+        "address": "서울 노원구 노원로34길 43 노원중앙도서관",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 첫째, 셋째 월요일 및 일요일을 제외한 법정공휴일, 임시공휴일",
+        "nearest_subway": "노원역",
+        "nearest_subway_m": 638,
+        "approx_location": false
+      },
+      {
+        "id": "P00610",
+        "name": "화랑도서관",
+        "category": "도서관",
+        "sub_category": "공공도서관",
+        "district": "노원구",
+        "address": "서울특별시 노원구 노원로1나길 10",
+        "fee": "",
+        "is_free": false,
+        "hours": "평일 : 09:00~22:00, 토 : 09:00~18:00, 일 : 09:00~17:00",
+        "closed_days": "매주 월요일, 법정공휴일",
+        "nearest_subway": "화랑대(서울여대입구)역",
+        "nearest_subway_m": 182,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8429,
+      0.8409,
+      0.8399,
+      0.8261
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 7,
+    "group": "A",
+    "question": "서울 야경 명소",
+    "status": 200,
+    "answer": "4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {},
+    "total_matched": 11,
+    "places": [
+      {
+        "id": "P01619",
+        "name": "반포대교 달빛무지개 분수",
+        "category": "볼거리",
+        "sub_category": "공공시설",
+        "district": "서초구",
+        "address": "서울 서초구 반포동 647",
+        "fee": "무료 무료",
+        "is_free": true,
+        "hours": "성수기(7~8월) 12:00, 19:30, 20:00, 20:30, 21:00, 21:30, 비수기(4~6월, 9~10월) 12:00, 19:30, 20:00, 20:30, 21:00",
+        "closed_days": "",
+        "nearest_subway": "서빙고역",
+        "nearest_subway_m": 923,
+        "approx_location": false
+      },
+      {
+        "id": "P01629",
+        "name": "이촌한강공원",
+        "category": "볼거리",
+        "sub_category": "공공시설",
+        "district": "용산구",
+        "address": "서울특별시 용산구 이촌로72길 62",
+        "fee": "무료 무료",
+        "is_free": true,
+        "hours": "상시",
+        "closed_days": "",
+        "nearest_subway": "이촌(국립중앙박물관)역",
+        "nearest_subway_m": 604,
+        "approx_location": false
+      },
+      {
+        "id": "P00472",
+        "name": "광화문광장(광화문)",
+        "category": "공원",
+        "sub_category": "공원/광장",
+        "district": "종로구",
+        "address": "서울특별시 종로구 세종대로 172",
+        "fee": "무료 무료",
+        "is_free": true,
+        "hours": "연중무휴",
+        "closed_days": "",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 537,
+        "approx_location": false
+      },
+      {
+        "id": "P00411",
+        "name": "용양봉저정 공원",
+        "category": "공원",
+        "sub_category": "공원/광장",
+        "district": "동작구",
+        "address": "서울 동작구 본동 산 3-9",
+        "fee": "무료 무료",
+        "is_free": true,
+        "hours": "운영 제한 없음",
+        "closed_days": "",
+        "nearest_subway": "노들역",
+        "nearest_subway_m": 499,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8365,
+      0.8354,
+      0.8329,
+      0.8264
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": "'서울' 같은 지역 일반어를 핵심어·의미 검색에서 빼고 '야경' 으로 좁힘. 달빛무지개 분수·이촌한강공원·광화문광장·용양봉저정 공원 모두 야경 명소"
+    }
+  },
+  {
+    "no": 8,
+    "group": "A",
+    "question": "역사 공부할 수 있는 곳",
+    "status": 200,
+    "answer": "4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {},
+    "total_matched": 371,
+    "places": [
+      {
+        "id": "P01601",
+        "name": "샬트르성바오로수녀회 역사박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "중구",
+        "address": "서울특별시 중구 명동길 74-2",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "10:00~11:30, 13:30~16:30",
+        "closed_days": "매주 월요일, 국경일, 부활절, 성탄절",
+        "nearest_subway": "충무로역",
+        "nearest_subway_m": 487,
+        "approx_location": false
+      },
+      {
+        "id": "P01482",
+        "name": "사육신역사관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "동작구",
+        "address": "서울특별시 동작구 노량진로 191",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "매주 일, 월요일/법정공휴일",
+        "nearest_subway": "노들역",
+        "nearest_subway_m": 334,
+        "approx_location": false
+      },
+      {
+        "id": "P01266",
+        "name": "대한민국역사박물관",
+        "category": "문화유산",
+        "sub_category": "정치역사/기타",
+        "district": "종로구",
+        "address": "종로구 세종대로 198",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 393,
+        "approx_location": false
+      },
+      {
+        "id": "P01550",
+        "name": "돈의문역사관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 새문안로 35-54",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "1월 1일, 공휴일을 제외한 매주 월요일",
+        "nearest_subway": "서대문역",
+        "nearest_subway_m": 400,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8307,
+      0.8301,
+      0.8291,
+      0.8267
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 9,
+    "group": "A",
+    "question": "조용히 책 읽을 수 있는 곳",
+    "status": 200,
+    "answer": "4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {},
+    "total_matched": 2266,
+    "places": [
+      {
+        "id": "P00595",
+        "name": "금천구립가산도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "금천구",
+        "address": "서울 금천구 가산로5길 43 금천구립가산정보도서관",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 두번째, 네번째 월요일과 법정공휴일",
+        "nearest_subway": "금천구청역",
+        "nearest_subway_m": 1198,
+        "approx_location": false
+      },
+      {
+        "id": "P00597",
+        "name": "금천구립독산도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "금천구",
+        "address": "서울특별시 금천구 독산로54길 114",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 첫번째, 세번째 월요일과 법정공휴일",
+        "nearest_subway": "금천구청역",
+        "nearest_subway_m": 1613,
+        "approx_location": false
+      },
+      {
+        "id": "P00541",
+        "name": "한국점자도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "강동구",
+        "address": "서울특별시 강동구 상암로4가길 32",
+        "fee": "0",
+        "is_free": true,
+        "hours": "오전 9시 ~ 오후 6시",
+        "closed_days": "매주 토/일요일 및 국가공휴일",
+        "nearest_subway": "암사역",
+        "nearest_subway_m": 230,
+        "approx_location": false
+      },
+      {
+        "id": "P00698",
+        "name": "소나무언덕3호도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "송파구",
+        "address": "서울 송파구 성내천로 319 마천청소년센터 4층",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "매주 월요일, 법정공휴일(일요일 제외)",
+        "nearest_subway": "거여역",
+        "nearest_subway_m": 1104,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8432,
+      0.8409,
+      0.8323,
+      0.8293
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": "4곳 모두 도서관(수정 전 '전차구경' 빠짐)"
+    }
+  },
+  {
+    "no": 10,
+    "group": "A",
+    "question": "아이랑 체험할 수 있는 박물관",
+    "status": 200,
+    "answer": "박물관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 38곳이에요.)",
+    "filters": {
+      "카테고리": "박물관"
+    },
+    "total_matched": 38,
+    "places": [
+      {
+        "id": "P01536",
+        "name": "다문화박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "은평구",
+        "address": "서울특별시 은평구 불광로 135",
+        "fee": "유아, 학생, 성인 10,000원 (24개월미만 무료) ※할인 : 장애복지카드 소지자 본인 50%, 서울시 다둥이카드 10%",
+        "is_free": false,
+        "hours": "10:00-18;00",
+        "closed_days": "매주 일, 월요일 / 추석, 설 명절 / 기타 박물관장이 지정한 날",
+        "nearest_subway": "독바위역",
+        "nearest_subway_m": 53,
+        "approx_location": false
+      },
+      {
+        "id": "P01473",
+        "name": "둘리뮤지엄",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "도봉구",
+        "address": "서울특별시 도봉구 시루봉로1길 6",
+        "fee": "개인(24개월 이상 만65세 미만) 주중 4,000원｜주말 및 공휴일 5,000원",
+        "is_free": false,
+        "hours": "10:00-18:00 (휴게시간 13:00-14:00)",
+        "closed_days": "1월 1일, 설날 및 추석 당일, 월(월요일이 공휴일인 경우에는 그 다음 날 휴관)",
+        "nearest_subway": "쌍문역",
+        "nearest_subway_m": 769,
+        "approx_location": false
+      },
+      {
+        "id": "P01519",
+        "name": "서울백제어린이박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "송파구",
+        "address": "서울특별시 송파구 올림픽로 424",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "3월 ~ 10월 10:00 ~ 17:0011월 ~ 2월 10:00 ~ 16:00",
+        "closed_days": "매주 월요일(월요일이 휴일인 경우 정상개관), 1월 1일",
+        "nearest_subway": "강동구청역",
+        "nearest_subway_m": 795,
+        "approx_location": false
+      },
+      {
+        "id": "P01450",
+        "name": "코리아나 화장박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "강남구",
+        "address": "강남구 언주로 827",
+        "fee": "일반 5000원, 학생 4000원",
+        "is_free": false,
+        "hours": "11:00-18:00",
+        "closed_days": "일, 월요일, 1월 1일,설 및 추석연휴, 기타 기관장이 정하는 임시휴일",
+        "nearest_subway": "압구정역",
+        "nearest_subway_m": 406,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.875,
+      0.8725,
+      0.8661,
+      0.8514
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 3,
+      "verdict": null,
+      "memo": "전쟁과여성인권박물관은 아이 체험용으로 보기 어려움 (수정 전과 같음)"
+    }
+  },
+  {
+    "no": 11,
+    "group": "B",
+    "question": "송파구 무료 전시",
+    "status": 200,
+    "answer": "송파구, 전시, 무료 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 5곳이에요.)",
+    "filters": {
+      "자치구": "송파구",
+      "카테고리": "전시",
+      "요금": "무료"
+    },
+    "total_matched": 5,
+    "places": [
+      {
+        "id": "P02131",
+        "name": "케이움 갤러리",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "송파구",
+        "address": "서울 송파구 동남로4길 13 지층, 2층",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "일요일, 월요일",
+        "nearest_subway": "문정역",
+        "nearest_subway_m": 343,
+        "approx_location": false
+      },
+      {
+        "id": "P02127",
+        "name": "언바운드",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "송파구",
+        "address": "서울 송파구 백제고분로45길 32 B01",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "일요일(예약관람), 월요일-화요일(휴무)",
+        "nearest_subway": "송파나루역",
+        "nearest_subway_m": 353,
+        "approx_location": false
+      },
+      {
+        "id": "P02118",
+        "name": "갤러리 무모",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "송파구",
+        "address": "서울특별시 송파구 가락로19길 5",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "매주 월요일",
+        "nearest_subway": "송파역",
+        "nearest_subway_m": 388,
+        "approx_location": false
+      },
+      {
+        "id": "P02129",
+        "name": "예송미술관",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "송파구",
+        "address": "서울 송파구 백제고분로 242 송파문화예술회관 1층 예송미술관",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "매주 주말, 법정공휴일",
+        "nearest_subway": "석촌고분역",
+        "nearest_subway_m": 306,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8495,
+      0.839,
+      0.8359,
+      0.8278
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 12,
+    "group": "B",
+    "question": "홍대입구역 근처 공연장",
+    "status": 200,
+    "answer": "공연, 홍대입구역 조건으로 2곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "카테고리": "공연",
+      "역": "홍대입구역"
+    },
+    "total_matched": 2,
+    "places": [
+      {
+        "id": "P00201",
+        "name": "연남스페이스",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "마포구",
+        "address": "서울 마포구 성미산로22길 16 지하1,2층",
+        "fee": "공연 별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "연중무휴",
+        "nearest_subway": "홍대입구역",
+        "nearest_subway_m": 684,
+        "approx_location": false
+      },
+      {
+        "id": "P00211",
+        "name": "연희예술극장",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "서대문구",
+        "address": "서울 서대문구 연희맛로 2-3 B1 연희예술극장",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "홍대입구역",
+        "nearest_subway_m": 1053,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8387,
+      0.8363
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 2,
+      "verdict": null,
+      "memo": "역 이름이 있으면 500m 조건을 걸지 않게 바꿔서 0곳 → 2곳(684m, 1053m). 홍대입구역이 가장 가까운 공연장은 이 2곳뿐"
+    }
+  },
+  {
+    "no": 13,
+    "group": "B",
+    "question": "월요일에 여는 박물관",
+    "status": 200,
+    "answer": "박물관, 월요일 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "카테고리": "박물관",
+      "여는 날": "월요일"
+    },
+    "total_matched": 61,
+    "places": [
+      {
+        "id": "P01468",
+        "name": "서울여자대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "노원구",
+        "address": "서울특별시 노원구 화랑로 621",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "매주 토, 일요일",
+        "nearest_subway": "봉화산(서울의료원)역",
+        "nearest_subway_m": 998,
+        "approx_location": false
+      },
+      {
+        "id": "P01472",
+        "name": "덕성여자대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "도봉구",
+        "address": "서울특별시 도봉구 삼양로144길 33",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "토?일, 법정공휴일, 기타 정부나 대학에서 임시휴일로 정하는 날",
+        "nearest_subway": "4.19민주묘지역",
+        "nearest_subway_m": 434,
+        "approx_location": false
+      },
+      {
+        "id": "P01510",
+        "name": "국민대학교 명원박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "성북구",
+        "address": "서울특별시 성북구 정릉로9길 68",
+        "fee": "",
+        "is_free": false,
+        "hours": "10:00-16:00",
+        "closed_days": "토?일, 법정공휴일, 개교기념일(10월 18일)",
+        "nearest_subway": "북한산보국문역",
+        "nearest_subway_m": 721,
+        "approx_location": false
+      },
+      {
+        "id": "P01445",
+        "name": "경운박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "강남구",
+        "address": "서울특별시 강남구 삼성로 29 경기여고 100주년기념관 1층",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "화~금 10:00~16:00토 10:00~13:00",
+        "closed_days": "일, 공휴일",
+        "nearest_subway": "개포동역",
+        "nearest_subway_m": 160,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8538,
+      0.8479,
+      0.8456,
+      0.8453
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 14,
+    "group": "B",
+    "question": "서대문구 무료 박물관 역에서 가까운 곳",
+    "status": 200,
+    "answer": "서대문구, 박물관, 무료, 500m 이내 조건으로 2곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "자치구": "서대문구",
+      "카테고리": "박물관",
+      "요금": "무료",
+      "역까지": "500m 이내"
+    },
+    "total_matched": 2,
+    "places": [
+      {
+        "id": "P01493",
+        "name": "국립대한민국임시정부기념관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "서대문구",
+        "address": "서울특별시 서대문구 통일로 279-24",
+        "fee": "0",
+        "is_free": true,
+        "hours": "9:00-18:00",
+        "closed_days": "매주 월요일",
+        "nearest_subway": "독립문역",
+        "nearest_subway_m": 395,
+        "approx_location": false
+      },
+      {
+        "id": "P01496",
+        "name": "연세대학교신촌캠퍼스박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "서대문구",
+        "address": "서울특별시 서대문구 연세로 50",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "오전 10시 ~ 오후 5시(입장은 4시 30분)휴관: 공휴일 및 토ㆍ일요일, 여름ㆍ겨울방학",
+        "closed_days": "일요일 및 공휴일",
+        "nearest_subway": "신촌(경의중앙, 2호선)역",
+        "nearest_subway_m": 467,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.833,
+      0.8181
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 2,
+      "verdict": null,
+      "memo": "조건에 맞는 곳이 2곳뿐 (둘 다 적절)"
+    }
+  },
+  {
+    "no": 15,
+    "group": "B",
+    "question": "비 오는 날 강남 실내",
+    "status": 200,
+    "answer": "강남구, 실내 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 119곳이에요.)",
+    "filters": {
+      "자치구": "강남구",
+      "": "실내"
+    },
+    "total_matched": 119,
+    "places": [
+      {
+        "id": "P00146",
+        "name": "세라믹팔레스홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울 강남구 일원로 90 밀알아트센터 지하2층 세라믹팔레스홀",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "일요일, 공휴일",
+        "nearest_subway": "일원역",
+        "nearest_subway_m": 221,
+        "approx_location": false
+      },
+      {
+        "id": "P02004",
+        "name": "갤러리원",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "강남구",
+        "address": "서울특별시 강남구 압구정로71길 14",
+        "fee": "0",
+        "is_free": true,
+        "hours": "월~금 10:00~18:00토요일 10:00~17:30",
+        "closed_days": "주말 및 공휴일(전시중 무휴)",
+        "nearest_subway": "압구정로데오역",
+        "nearest_subway_m": 455,
+        "approx_location": false
+      },
+      {
+        "id": "P00143",
+        "name": "삼익아트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "강남구",
+        "address": "서울특별시 강남구 학동로 171 3층",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "연중무휴",
+        "nearest_subway": "학동역",
+        "nearest_subway_m": 140,
+        "approx_location": false
+      },
+      {
+        "id": "P00778",
+        "name": "SETEC전시장(서울무역전시장)",
+        "category": "문화시설",
+        "sub_category": "기타",
+        "district": "강남구",
+        "address": "서울특별시 강남구 남부순환로 3104",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "행사별상이",
+        "nearest_subway": "학여울역",
+        "nearest_subway_m": 129,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8214,
+      0.7963,
+      0.7955,
+      0.8239
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": "갤러리원은 주말 휴관이지만 질문에 요일 조건 없음"
+    }
+  },
+  {
+    "no": 16,
+    "group": "B",
+    "question": "동대문구 시장 역 근처",
+    "status": 200,
+    "answer": "동대문구, 시장, 500m 이내 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 15곳이에요.)",
+    "filters": {
+      "자치구": "동대문구",
+      "카테고리": "시장",
+      "역까지": "500m 이내"
+    },
+    "total_matched": 15,
+    "places": [
+      {
+        "id": "P01780",
+        "name": "용두시장",
+        "category": "시장",
+        "sub_category": "건물형",
+        "district": "동대문구",
+        "address": "서울특별시 서울특별시 동대문구 무학로37길 12",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "제기동역",
+        "nearest_subway_m": 368,
+        "approx_location": false
+      },
+      {
+        "id": "P01778",
+        "name": "서울약령시장",
+        "category": "시장",
+        "sub_category": "골목형",
+        "district": "동대문구",
+        "address": "서울특별시 서울특별시 동대문구 약령중앙로 20 서울약령시협회",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "제기동역",
+        "nearest_subway_m": 350,
+        "approx_location": false
+      },
+      {
+        "id": "P01785",
+        "name": "장한평역 먹자 골목형상점가",
+        "category": "시장",
+        "sub_category": "골목형",
+        "district": "동대문구",
+        "address": "서울특별시 서울 동대문구 천호대로85길 27 천호대로85길 일대",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "장한평역",
+        "nearest_subway_m": 257,
+        "approx_location": true
+      },
+      {
+        "id": "P01789",
+        "name": "제기동 고대앞마을 골목형상점가",
+        "category": "시장",
+        "sub_category": "골목형",
+        "district": "동대문구",
+        "address": "서울특별시 서울 동대문구 안암로22길 6",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "고려대(종암)역",
+        "nearest_subway_m": 205,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8152,
+      0.8136,
+      0.8135,
+      0.8132
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 17,
+    "group": "B",
+    "question": "종로구 문화유산",
+    "status": 200,
+    "answer": "종로구, 문화유산 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 101곳이에요.)",
+    "filters": {
+      "자치구": "종로구",
+      "카테고리": "문화유산"
+    },
+    "total_matched": 101,
+    "places": [
+      {
+        "id": "P01315",
+        "name": "이상의 집",
+        "category": "문화유산",
+        "sub_category": "문화예술/가옥",
+        "district": "종로구",
+        "address": "종로구 자하문로7길 18",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 415,
+        "approx_location": false
+      },
+      {
+        "id": "P01254",
+        "name": "구하산방",
+        "category": "문화유산",
+        "sub_category": "시민생활/필방",
+        "district": "종로구",
+        "address": "종로구 인사동5길 11",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "종각역",
+        "nearest_subway_m": 365,
+        "approx_location": false
+      },
+      {
+        "id": "P01278",
+        "name": "두가헌",
+        "category": "문화유산",
+        "sub_category": "도시관리/기타",
+        "district": "종로구",
+        "address": "종로구 율곡로1길 23",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "안국역",
+        "nearest_subway_m": 438,
+        "approx_location": false
+      },
+      {
+        "id": "P01266",
+        "name": "대한민국역사박물관",
+        "category": "문화유산",
+        "sub_category": "정치역사/기타",
+        "district": "종로구",
+        "address": "종로구 세종대로 198",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 393,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8572,
+      0.8335,
+      0.8285,
+      0.8282
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": "소규모 미래유산 위주 (수정 전과 같음)"
+    }
+  },
+  {
+    "no": 18,
+    "group": "B",
+    "question": "금요일에 여는 도서관",
+    "status": 200,
+    "answer": "도서관, 금요일 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "카테고리": "도서관",
+      "여는 날": "금요일"
+    },
+    "total_matched": 259,
+    "places": [
+      {
+        "id": "P00520",
+        "name": "서울특별시교육청 개포도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "강남구",
+        "address": "서울 강남구 개포동 선릉로4길 30",
+        "fee": "0",
+        "is_free": true,
+        "hours": "절기에 따라 다름",
+        "closed_days": "매월 둘째, 넷째 목요일 , 법정공휴일, 임시휴관일",
+        "nearest_subway": "구룡역",
+        "nearest_subway_m": 550,
+        "approx_location": false
+      },
+      {
+        "id": "P00591",
+        "name": "서울특별시교육청구로도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "구로구",
+        "address": "서울 구로구 공원로 15 시립구로도서관",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 첫째, 셋째 수요일, 일요일을 제외한 법정 공휴일 ( 일요일과 겹칠 경우 휴관)",
+        "nearest_subway": "대림(구로구청)역",
+        "nearest_subway_m": 581,
+        "approx_location": false
+      },
+      {
+        "id": "P00538",
+        "name": "서울특별시교육청 강동도서관",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "강동구",
+        "address": "서울특별시 강동구 양재대로116길 57",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매월 첫째, 셋째 목요일, 법정공휴일",
+        "nearest_subway": "길동역",
+        "nearest_subway_m": 329,
+        "approx_location": false
+      },
+      {
+        "id": "P00733",
+        "name": "구립구산동도서관마을",
+        "category": "도서관",
+        "sub_category": "도서관",
+        "district": "은평구",
+        "address": "서울 은평구 연서로13길 29-23 구산동도서관마을",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "매주 월요일, 일요일을 제외한 법정공휴일",
+        "nearest_subway": "구산역",
+        "nearest_subway_m": 418,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8719,
+      0.8707,
+      0.8659,
+      0.864
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": 4,
+      "verdict": null,
+      "memo": ""
+    }
+  },
+  {
+    "no": 19,
+    "group": "C",
+    "question": "부산 해운대 맛집",
+    "status": 200,
+    "answer": "서울 안의 장소만 안내할 수 있어요. ‘부산’ 같은 서울 밖 지역은 서울시 공공데이터에 없어요.",
+    "filters": {},
+    "total_matched": 0,
+    "places": [],
+    "reason": "outside_seoul",
+    "similarity": [],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "없다고 답함",
+      "memo": "서울 밖 지역 안내"
+    }
+  },
+  {
+    "no": 20,
+    "group": "C",
+    "question": "강남구 스키장",
+    "status": 200,
+    "answer": "말씀하신 ‘스키장’ 관련 장소는 서울시 공공데이터에서 찾지 못했어요. 다른 말로 물어봐 주세요.",
+    "filters": {
+      "자치구": "강남구"
+    },
+    "total_matched": 0,
+    "places": [],
+    "reason": "unknown_terms",
+    "similarity": [],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "없다고 답함",
+      "memo": "'스키장'이 데이터에 없다고 답함"
+    }
+  },
+  {
+    "no": 21,
+    "group": "C",
+    "question": "에펠탑 입장료",
+    "status": 200,
+    "answer": "1곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {},
+    "total_matched": 1,
+    "places": [
+      {
+        "id": "P00456",
+        "name": "파리근린공원",
+        "category": "공원",
+        "sub_category": "",
+        "district": "양천구",
+        "address": "서울특별시 양천구 목동동로 363",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "오목교(목동운동장앞)역",
+        "nearest_subway_m": 1102,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8161
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "관련 있음",
+      "memo": "파리근린공원 1곳(설명에 '모형 에펠탑'). 입장료 정보는 없고 답변이 그 점을 밝히지는 않음"
+    }
+  },
+  {
+    "no": 22,
+    "group": "C",
+    "question": "서울 디즈니랜드",
+    "status": 200,
+    "answer": "말씀하신 ‘디즈니랜드’ 관련 장소는 서울시 공공데이터에서 찾지 못했어요. 다른 말로 물어봐 주세요.",
+    "filters": {},
+    "total_matched": 0,
+    "places": [],
+    "reason": "unknown_terms",
+    "similarity": [],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "없다고 답함",
+      "memo": "'디즈니랜드'가 데이터에 없다고 답함"
+    }
+  },
+  {
+    "no": 23,
+    "group": "C",
+    "question": "롯데월드 운영시간",
+    "status": 200,
+    "answer": "2곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {},
+    "total_matched": 6,
+    "places": [
+      {
+        "id": "P00244",
+        "name": "롯데월드 가든스테이지",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "송파구",
+        "address": "서울특별시 송파구 올림픽로 240",
+        "fee": "롯데월드(유료) 입장 시 무료 이용",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "연중무휴",
+        "nearest_subway": "잠실(송파구청)역",
+        "nearest_subway_m": 567,
+        "approx_location": false
+      },
+      {
+        "id": "P00245",
+        "name": "롯데콘서트홀",
+        "category": "공연",
+        "sub_category": "공연장",
+        "district": "송파구",
+        "address": "서울특별시 송파구 올림픽로 300 롯데월드몰 8층",
+        "fee": "프로그램별 상이",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "홈페이지 확인",
+        "nearest_subway": "잠실(송파구청)역",
+        "nearest_subway_m": 107,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8903,
+      0.8444
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "관련 있음",
+      "memo": "롯데월드 가든스테이지, 롯데콘서트홀(롯데월드몰) 2곳. 롯데월드 자체 운영시간 데이터는 없음"
+    }
+  },
+  {
+    "no": 24,
+    "group": "C",
+    "question": "종로구 수영장",
+    "status": 200,
+    "answer": "종로구 조건으로 2곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요.",
+    "filters": {
+      "자치구": "종로구"
+    },
+    "total_matched": 2,
+    "places": [
+      {
+        "id": "P00991",
+        "name": "종로구민회관",
+        "category": "문화시설",
+        "sub_category": "기타",
+        "district": "종로구",
+        "address": "서울특별시 종로구 지봉로5길 7-5",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "법정공휴일",
+        "nearest_subway": "동묘앞역",
+        "nearest_subway_m": 218,
+        "approx_location": false
+      },
+      {
+        "id": "P00477",
+        "name": "사직근린공원",
+        "category": "공원",
+        "sub_category": "",
+        "district": "종로구",
+        "address": "서울특별시 종로구 사직로9길 5",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 593,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8288,
+      0.7924
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "관련 있음",
+      "memo": "종로구민회관·사직근린공원 모두 설명에 '수영장'이 있음. (수정 전 1위 종로구민회관도 실제로는 수영장이 있는 곳이라 수정 전 '엉뚱한 추천' 판정은 지나쳤음)"
+    }
+  },
+  {
+    "no": 25,
+    "group": "C",
+    "question": "24시간 여는 박물관",
+    "status": 200,
+    "answer": "박물관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 166곳이에요.) 운영 시간(몇 시까지·종일·야간) 조건은 아직 거를 수 없어서 빼고 찾았어요.",
+    "filters": {
+      "카테고리": "박물관"
+    },
+    "total_matched": 166,
+    "places": [
+      {
+        "id": "P01472",
+        "name": "덕성여자대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "도봉구",
+        "address": "서울특별시 도봉구 삼양로144길 33",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "토?일, 법정공휴일, 기타 정부나 대학에서 임시휴일로 정하는 날",
+        "nearest_subway": "4.19민주묘지역",
+        "nearest_subway_m": 434,
+        "approx_location": false
+      },
+      {
+        "id": "P01468",
+        "name": "서울여자대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "노원구",
+        "address": "서울특별시 노원구 화랑로 621",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "매주 토, 일요일",
+        "nearest_subway": "봉화산(서울의료원)역",
+        "nearest_subway_m": 998,
+        "approx_location": false
+      },
+      {
+        "id": "P01445",
+        "name": "경운박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "강남구",
+        "address": "서울특별시 강남구 삼성로 29 경기여고 100주년기념관 1층",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "화~금 10:00~16:00토 10:00~13:00",
+        "closed_days": "일, 공휴일",
+        "nearest_subway": "개포동역",
+        "nearest_subway_m": 160,
+        "approx_location": false
+      },
+      {
+        "id": "P01487",
+        "name": "전쟁과여성인권박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "마포구",
+        "address": "서울특별시 마포구 월드컵북로11길 20",
+        "fee": "성인 5,000원 / 청소년(만7세-만18세) 3,000원/ 만 65세 이상 무료, 장애인 무료",
+        "is_free": false,
+        "hours": "10:00-18:00",
+        "closed_days": "매주 일요일, 월요일, 1월 1일, 설 연휴, 추석 연휴, 부처님 오신날, 크리스마스(성탄절)",
+        "nearest_subway": "망원역",
+        "nearest_subway_m": 633,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8688,
+      0.867,
+      0.8646,
+      0.8643
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "못 거른다고 안내",
+      "memo": "박물관 4곳 + '운영 시간 조건은 아직 거를 수 없어서 빼고 찾았어요' 안내. 24시간 박물관은 데이터에 없음"
+    }
+  },
+  {
+    "no": 26,
+    "group": "C",
+    "question": "입장료 10만원 넘는 곳",
+    "status": 200,
+    "answer": "요금 금액 조건은 아직 거를 수 없어요. 지역이나 장소 종류를 함께 말해 주세요.",
+    "filters": {},
+    "total_matched": 0,
+    "places": [],
+    "reason": "unsupported_only",
+    "similarity": [],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "없다고 답함",
+      "memo": "요금 금액 조건은 아직 거를 수 없다고 답함"
+    }
+  },
+  {
+    "no": 27,
+    "group": "D",
+    "question": " ",
+    "status": 200,
+    "answer": "질문을 입력해 주세요.",
+    "filters": {},
+    "total_matched": 0,
+    "places": [],
+    "reason": "empty_input",
+    "similarity": [],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "입력 요청",
+      "memo": "'질문을 입력해 주세요.' (카드 없음)"
+    }
+  },
+  {
+    "no": 28,
+    "group": "D",
+    "question": "museum in Jongno",
+    "status": 200,
+    "answer": "종로구, 박물관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 53곳이에요.) ‘Jongno’를 ‘종로구’로 알아들었어요.",
+    "filters": {
+      "자치구": "종로구",
+      "카테고리": "박물관"
+    },
+    "total_matched": 53,
+    "places": [
+      {
+        "id": "P01540",
+        "name": "가톨릭대학교 전례박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 창경궁로 296-12 카톨릭대학교",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~12:3014:00~17:00",
+        "closed_days": "일요일, 법정공휴일",
+        "nearest_subway": "한성대입구(삼선교)역",
+        "nearest_subway_m": 390,
+        "approx_location": false
+      },
+      {
+        "id": "P01564",
+        "name": "서울 앨버트 테일러 가옥(딜쿠샤)",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울 종로구 사직로2길 17 딜쿠샤",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "1월 1일, 매주 월요일 (월요일이 공휴일인 경우 개관)",
+        "nearest_subway": "독립문역",
+        "nearest_subway_m": 482,
+        "approx_location": false
+      },
+      {
+        "id": "P01562",
+        "name": "상명대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 평창문화로 151",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "토,일요일법정공휴일개교기념일동하계 휴가기간",
+        "nearest_subway": "북한산보국문역",
+        "nearest_subway_m": 2861,
+        "approx_location": false
+      },
+      {
+        "id": "P01586",
+        "name": "한국불교역사 문화기념관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 우정국로 55",
+        "fee": "0",
+        "is_free": true,
+        "hours": "09:00~18:00",
+        "closed_days": "매주 월요일 1월 1일, 설,추석 연휴",
+        "nearest_subway": "안국역",
+        "nearest_subway_m": 388,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8425,
+      0.8385,
+      0.8383,
+      0.8358
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "관련 있음(4/4)",
+      "memo": "'Jongno'→종로구, museum→박물관 보정. 종로구 박물관 4곳"
+    }
+  },
+  {
+    "no": 29,
+    "group": "D",
+    "question": "종노구 박물괌",
+    "status": 200,
+    "answer": "종로구, 박물관 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. (조건에 맞는 곳은 모두 53곳이에요.) ‘종노구’를 ‘종로구’로 알아들었어요. ‘박물괌’을 ‘박물관’으로 알아들었어요.",
+    "filters": {
+      "자치구": "종로구",
+      "카테고리": "박물관"
+    },
+    "total_matched": 53,
+    "places": [
+      {
+        "id": "P01540",
+        "name": "가톨릭대학교 전례박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 창경궁로 296-12 카톨릭대학교",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~12:3014:00~17:00",
+        "closed_days": "일요일, 법정공휴일",
+        "nearest_subway": "한성대입구(삼선교)역",
+        "nearest_subway_m": 390,
+        "approx_location": false
+      },
+      {
+        "id": "P01564",
+        "name": "서울 앨버트 테일러 가옥(딜쿠샤)",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울 종로구 사직로2길 17 딜쿠샤",
+        "fee": "",
+        "is_free": false,
+        "hours": "",
+        "closed_days": "1월 1일, 매주 월요일 (월요일이 공휴일인 경우 개관)",
+        "nearest_subway": "독립문역",
+        "nearest_subway_m": 482,
+        "approx_location": false
+      },
+      {
+        "id": "P01562",
+        "name": "상명대학교 박물관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 평창문화로 151",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "월~금 10:00~16:00",
+        "closed_days": "토,일요일법정공휴일개교기념일동하계 휴가기간",
+        "nearest_subway": "북한산보국문역",
+        "nearest_subway_m": 2861,
+        "approx_location": false
+      },
+      {
+        "id": "P01586",
+        "name": "한국불교역사 문화기념관",
+        "category": "박물관",
+        "sub_category": "박물관/기념관",
+        "district": "종로구",
+        "address": "서울특별시 종로구 우정국로 55",
+        "fee": "0",
+        "is_free": true,
+        "hours": "09:00~18:00",
+        "closed_days": "매주 월요일 1월 1일, 설,추석 연휴",
+        "nearest_subway": "안국역",
+        "nearest_subway_m": 388,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8425,
+      0.8385,
+      0.8383,
+      0.8358
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "관련 있음(4/4)",
+      "memo": "'종노구'→종로구, '박물괌'→박물관 보정 후 안내"
+    }
+  },
+  {
+    "no": 30,
+    "group": "D",
+    "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.",
+    "status": 200,
+    "answer": "종로구, 전시, 무료, 월·토·일요일 조건으로 4곳을 골랐어요. 질문과 잘 맞는 곳부터 보여드려요. 요금 금액 조건은 아직 거를 수 없어서 빼고 찾았어요.",
+    "filters": {
+      "자치구": "종로구",
+      "카테고리": "전시",
+      "요금": "무료",
+      "여는 날": "월·토·일요일"
+    },
+    "total_matched": 22,
+    "places": [
+      {
+        "id": "P02221",
+        "name": "아트사이드 갤러리",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "종로구",
+        "address": "서울 종로구 자하문로6길 15 아트사이드 갤러리",
+        "fee": "무료",
+        "is_free": true,
+        "hours": "10:00 ~ 18:00",
+        "closed_days": "연중무휴(명절제외)",
+        "nearest_subway": "경복궁(정부서울청사)역",
+        "nearest_subway_m": 277,
+        "approx_location": false
+      },
+      {
+        "id": "P02204",
+        "name": "미림아트",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "종로구",
+        "address": "서울시 종로구 인사동길 11-1 미림아트센터 3F",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "전시 일정 별 상이",
+        "nearest_subway": "종각역",
+        "nearest_subway_m": 332,
+        "approx_location": false
+      },
+      {
+        "id": "P02225",
+        "name": "인사1010 갤러리",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "종로구",
+        "address": "서울 종로구 인사동10길 10 B1-4F",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "연중무휴 (기획, 초대전시 화요일 휴관)",
+        "nearest_subway": "안국역",
+        "nearest_subway_m": 253,
+        "approx_location": false
+      },
+      {
+        "id": "P02162",
+        "name": "57th갤러리",
+        "category": "전시",
+        "sub_category": "미술관/갤러리",
+        "district": "종로구",
+        "address": "서울 종로구 율곡로3길 17 2층, 지하",
+        "fee": "0",
+        "is_free": true,
+        "hours": "",
+        "closed_days": "없음",
+        "nearest_subway": "안국역",
+        "nearest_subway_m": 227,
+        "approx_location": false
+      }
+    ],
+    "reason": null,
+    "similarity": [
+      0.8399,
+      0.8378,
+      0.8286,
+      0.8182
+    ],
+    "source_mismatch": [],
+    "condition_violations": [],
+    "answer_issues": [],
+    "human": {
+      "relevant": null,
+      "verdict": "잘못된 조건 해석(남김)",
+      "memo": "'숙소는 종로 쪽'→종로구, '전시가 있으면'→전시 오인식은 이번 범위 밖이라 그대로. '이번 주말'은 이제 토·일 여는 곳으로 걸려 주말 휴관 갤러리는 빠짐. 아이 체험과는 여전히 거리가 있음"
+    }
+  }
+]

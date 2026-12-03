@@ -1,0 +1,309 @@
+[
+ {
+  "type": "역→장소",
+  "question": "중화역에서 숭례문 가려면 어떻게 가?",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "중화역에서 숭례문까지 지하철 경로(추정)예요: 7호선 중화역에서 태릉입구역까지 2개 역 → 6호선 태릉입구역에서 동묘앞역까지 9개 역 → 1호선 동묘앞역에서 시청역까지 5개 역. 환승 2번, 열차 약 37분, 내려서 숭례문까지 걸어서 약 404m(약 6분), 모두 약 43분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "7호선 중화역→태릉입구역(2)",
+   "6호선 태릉입구역→동묘앞역(9)",
+   "1호선 동묘앞역→시청역(5)"
+  ],
+  "total_min": 43,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 2334.157500001311
+ },
+ {
+  "type": "역→장소",
+  "question": "혜화역에서 국립중앙박물관 가는 법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "혜화역에서 국립중앙박물관까지 지하철 경로(추정)예요: 4호선 혜화역에서 이촌역까지 10개 역. 환승 0번, 열차 약 19분, 내려서 국립중앙박물관까지 걸어서 약 622m(약 9분), 모두 약 28분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "4호선 혜화역→이촌역(10)"
+  ],
+  "total_min": 28,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 6.548499994096346
+ },
+ {
+  "type": "역→장소",
+  "question": "잠실역에서 서울숲 어떻게 가",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "잠실역에서 서울숲까지 지하철 경로(추정)예요: 2호선 잠실역에서 뚝섬역까지 6개 역. 환승 0번, 열차 약 12분, 내려서 서울숲까지 걸어서 약 674m(약 10분), 모두 약 22분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "2호선 잠실역→뚝섬역(6)"
+  ],
+  "total_min": 22,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 6.92469999921741
+ },
+ {
+  "type": "역→역",
+  "question": "강남역에서 홍대입구역까지 어떻게 가",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "강남역에서 홍대입구역까지 지하철 경로(추정)예요: 2호선 강남역에서 홍대입구역까지 17개 역. 환승 0번, 열차 약 38분, 모두 약 38분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "2호선 강남역→홍대입구역(17)"
+  ],
+  "total_min": 38,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 1.4401000007637776
+ },
+ {
+  "type": "역→역",
+  "question": "사당역에서 이수역 가는 길",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "사당역에서 이수역까지 지하철 경로(추정)예요: 4호선 사당역에서 총신대입구역까지 1개 역. 환승 0번, 열차 약 6분, 모두 약 6분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "4호선 사당역→총신대입구역(1)"
+  ],
+  "total_min": 6,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 1.1530999981914647
+ },
+ {
+  "type": "역→역",
+  "question": "김포공항역에서 여의도역 가려면",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "김포공항역에서 여의도역까지 지하철 경로(추정)예요: 5호선 김포공항역에서 여의도역까지 14개 역. 환승 0번, 열차 약 28분, 모두 약 28분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "5호선 김포공항역→여의도역(14)"
+  ],
+  "total_min": 28,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 2.744400000665337
+ },
+ {
+  "type": "장소→장소",
+  "question": "N서울타워에서 서울숲 가는 길",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "N서울타워에서 서울숲까지 지하철 경로(추정)예요: 4호선 명동역에서 동대문역사문화공원역까지 2개 역 → 2호선 동대문역사문화공원역에서 뚝섬역까지 5개 역. 환승 1번, 열차 약 17분, 내려서 서울숲까지 걸어서 약 674m(약 10분), 모두 약 27분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "4호선 명동역→동대문역사문화공원역(2)",
+   "2호선 동대문역사문화공원역→뚝섬역(5)"
+  ],
+  "total_min": 27,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 11.875899996084627
+ },
+ {
+  "type": "장소→장소",
+  "question": "경복궁에서 남산골한옥마을 가는 방법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "경복궁역에서 남산골한옥마을까지 지하철 경로(추정)예요: 3호선 경복궁역에서 충무로역까지 4개 역. 환승 0번, 열차 약 7분, 내려서 남산골한옥마을까지 걸어서 약 240m(약 4분), 모두 약 11분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "3호선 경복궁역→충무로역(4)"
+  ],
+  "total_min": 11,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 6.399600002623629
+ },
+ {
+  "type": "출발지 없음",
+  "question": "숭례문 가는 법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "nearby",
+  "got": "nearby",
+  "ok": true,
+  "answer": "‘숭례문’에서 가까운 역은 회현역(직선 약 371m, 도보 약 6분)이에요. 출발지를 함께 말해 주시면 지하철 경로를 찾아 드려요. (예: ‘중화역에서 숭례문 가는 법’)",
+  "legs": [],
+  "total_min": null,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 6.731199995556381
+ },
+ {
+  "type": "출발지 없음",
+  "question": "북촌한옥마을 가려면",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "nearby",
+  "got": "nearby",
+  "ok": true,
+  "answer": "‘북촌동양문화박물관’에서 가까운 역은 안국역(직선 약 846m, 도보 약 13분)이에요. 출발지를 함께 말해 주시면 지하철 경로를 찾아 드려요. (예: ‘중화역에서 북촌동양문화박물관 가는 법’)",
+  "legs": [],
+  "total_min": null,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 10654.252299995278
+ },
+ {
+  "type": "띄어쓰기 없음",
+  "question": "중화역에서숭례문가는법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "중화역에서 숭례문까지 지하철 경로(추정)예요: 7호선 중화역에서 태릉입구역까지 2개 역 → 6호선 태릉입구역에서 동묘앞역까지 9개 역 → 1호선 동묘앞역에서 시청역까지 5개 역. 환승 2번, 열차 약 37분, 내려서 숭례문까지 걸어서 약 404m(약 6분), 모두 약 43분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "7호선 중화역→태릉입구역(2)",
+   "6호선 태릉입구역→동묘앞역(9)",
+   "1호선 동묘앞역→시청역(5)"
+  ],
+  "total_min": 43,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 96.85630000603851
+ },
+ {
+  "type": "띄어쓰기 없음",
+  "question": "왕십리역에서광화문역까지어떻게가",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "route",
+  "got": "route",
+  "ok": true,
+  "answer": "왕십리역에서 광화문역까지 지하철 경로(추정)예요: 5호선 왕십리역에서 광화문역까지 7개 역. 환승 0번, 열차 약 14분, 모두 약 14분이에요. 실제 시간은 배차 간격·환승 거리에 따라 달라요.",
+  "legs": [
+   "5호선 왕십리역→광화문역(7)"
+  ],
+  "total_min": 14,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 2.3208999991766177
+ },
+ {
+  "type": "없는 장소",
+  "question": "중화역에서 아무개궁전 가는 법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "not_found",
+  "got": "not_found",
+  "ok": true,
+  "answer": "도착지 ‘아무개궁전’를 서울시 공공데이터에서 찾지 못했어요. 장소나 역 이름을 다시 확인해 주세요.",
+  "legs": [],
+  "total_min": null,
+  "links": [],
+  "ms": 24.47509999910835
+ },
+ {
+  "type": "서울 밖",
+  "question": "중화역에서 해운대 가는 법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "outside",
+  "got": "outside",
+  "ok": true,
+  "answer": "서울 안의 장소만 안내할 수 있어요. ‘해운대’은(는) 서울시 공공데이터에 없어요.",
+  "legs": [],
+  "total_min": null,
+  "links": [],
+  "ms": 2.0282999976188876
+ },
+ {
+  "type": "데이터 밖 노선",
+  "question": "신논현역에서 숭례문 가는 법",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "unknown_line",
+  "got": "unknown_line",
+  "ok": true,
+  "answer": "출발지 ‘신논현역’는 아직 길찾기 데이터에 없는 노선의 역이라(지금은 서울교통공사 1~8호선만 있어요) 경로를 계산하지 못했어요. 아래 지도 앱 링크로 확인해 주세요.",
+  "legs": [],
+  "total_min": null,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 12.978600003407337
+ },
+ {
+  "type": "데이터 밖 노선",
+  "question": "중화역에서 마곡나루역 가려면",
+  "intent": true,
+  "ok_origin": true,
+  "ok_dest": true,
+  "expected": "unknown_line",
+  "got": "unknown_line",
+  "ok": true,
+  "answer": "‘마곡나루역’은(는) 아직 길찾기 데이터에 없는 노선의 역이에요(지금은 서울교통공사 1~8호선만 있어요). 아래 지도 앱 링크로 확인해 주세요.",
+  "legs": [],
+  "total_min": null,
+  "links": [
+   "kakao",
+   "naver"
+  ],
+  "ms": 6.219199996849056
+ }
+]

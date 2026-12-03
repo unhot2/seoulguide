@@ -1,0 +1,129 @@
+{
+ "config": "③ 벡터 e5-small (서비스), 수정 전 코드",
+ "nDCG@4": 0.3842630188266872,
+ "P@4": 0.17857142857142858,
+ "거절정확도": 0.5714285714285714,
+ "오거절률": 0.2857142857142857,
+ "미판정카드(0점 처리)": 5,
+ "runs": [
+  {
+   "qid": "holdout-001",
+   "question": "!!!",
+   "reason": null,
+   "names": [
+    "한국공예문화진흥원",
+    "다문화박물관",
+    "민속극장풍류",
+    "덕수궁 돌담길"
+   ]
+  },
+  {
+   "qid": "holdout-002",
+   "question": "12345",
+   "reason": "low_similarity",
+   "names": []
+  },
+  {
+   "qid": "holdout-003",
+   "question": "ㅎㅎㅎ",
+   "reason": null,
+   "names": [
+    "한국공예문화진흥원",
+    "다문화박물관",
+    "민속극장풍류",
+    "덕수궁 돌담길"
+   ]
+  },
+  {
+   "qid": "holdout-004",
+   "question": "당구장 추천",
+   "reason": "unknown_terms",
+   "names": []
+  },
+  {
+   "qid": "holdout-005",
+   "question": "보드게임 카페",
+   "reason": null,
+   "names": [
+    "앤스 갤러리 카페(Ns Cafe)",
+    "카페 귀천",
+    "부암아트",
+    "드플로허"
+   ]
+  },
+  {
+   "qid": "holdout-006",
+   "question": "수상스키 타는 곳",
+   "reason": "unknown_terms",
+   "names": []
+  },
+  {
+   "qid": "holdout-007",
+   "question": "코인노래방",
+   "reason": "unknown_terms",
+   "names": []
+  },
+  {
+   "qid": "holdout-008",
+   "question": "중고차 시장",
+   "reason": "no_keyword_match",
+   "names": []
+  },
+  {
+   "qid": "holdout-009",
+   "question": "청과물 시장",
+   "reason": "no_keyword_match",
+   "names": []
+  },
+  {
+   "qid": "holdout-010",
+   "question": "기계 공구 시장",
+   "reason": null,
+   "names": [
+    "영등포시장기계공구상가",
+    "청계천공구상가"
+   ]
+  },
+  {
+   "qid": "holdout-011",
+   "question": "악기 상가 구경",
+   "reason": null,
+   "names": [
+    "낙원악기상가",
+    "용산전자상가(원효전자상가)",
+    "용산전자상가(선인상가 21, 22동)",
+    "용산전자상가(나진상가 12, 13, 17, 18, 19, 20동)"
+   ]
+  },
+  {
+   "qid": "holdout-012",
+   "question": "김치 박물관",
+   "reason": null,
+   "names": [
+    "뮤지엄김치간"
+   ]
+  },
+  {
+   "qid": "holdout-013",
+   "question": "책 박물관",
+   "reason": null,
+   "names": [
+    "피규어뮤지엄더블유",
+    "서울여자대학교 박물관",
+    "덕성여자대학교 박물관",
+    "국민대학교 명원박물관"
+   ]
+  },
+  {
+   "qid": "holdout-014",
+   "question": "꽃 구경하기 좋은 거리",
+   "reason": null,
+   "names": [
+    "덕수궁 돌담길",
+    "천호디자인거리",
+    "신의주찹쌀순대",
+    "무교동음식문화의거리"
+   ]
+  }
+ ]
+}

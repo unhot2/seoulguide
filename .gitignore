@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.claude/
+
+# 빌드 결과 (python -m ingest.build_vectordb 로 다시 생성)
+data/vectordb/
+data/vectordb_ko/

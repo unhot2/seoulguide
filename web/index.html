@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울시 안내도우미</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css?v=20261203">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side" aria-label="메뉴">
+    <div class="brand">
+      <div class="logo"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="none" stroke="#0052a4" stroke-width="3"/><path d="M13 6v8l5 3" stroke="#ef7c1c" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+      <h1>서울시 안내도우미<small>공공데이터 기반 장소 안내</small></h1>
+    </div>
+    <button class="new" id="newChat" type="button">＋ 새 대화</button>
+    <div>
+      <h2>최근 대화</h2>
+      <ul class="hist" id="hist"></ul>
+    </div>
+    <div>
+      <h2>데이터에 담긴 장소</h2>
+      <div class="cats" id="cats"></div>
+    </div>
+    <p class="foot" id="foot">데이터 불러오는 중…</p>
+  </aside>
+
+  <main class="chat">
+    <div class="top">
+      <button class="menu" id="menu" type="button" aria-label="메뉴 열기">☰</button>
+      <h2 id="title">새 대화</h2>
+      <span class="pill" id="today"></span>
+    </div>
+    <div class="log" id="log">
+      <div class="empty" id="empty">
+        <h3>어디로 가 볼까요?</h3>
+        <p>지역, 장소 종류, 요금, 가까운 지하철역 같은 조건을 편하게 적어 주세요.</p>
+      </div>
+    </div>
+    <div class="composer">
+      <div class="sugg" id="sugg" aria-label="추천 질문">
+        <button type="button">종로 쪽 비 오는 날 무료 박물관, 역에서 가까운 곳</button>
+        <button type="button">마포구 공공도서관</button>
+        <button type="button">월요일에 여는 미술관</button>
+        <button type="button">성동구 전통시장</button>
+      </div>
+      <form id="f">
+        <input id="q" type="text" autocomplete="off" placeholder="가고 싶은 곳, 지역, 조건을 물어보세요" aria-label="질문 입력">
+        <button type="submit" aria-label="보내기">↑</button>
+      </form>
+    </div>
+  </main>
+
+  <section class="mapp" aria-label="지도">
+    <div class="top"><h2>주변 지도</h2><span class="pill" id="mapSub">검색 결과가 여기 표시돼요</span></div>
+    <div id="map"></div>
+    <div class="detail" id="detail"><p>장소 카드나 지도 핀을 누르면 자세한 정보가 나와요.</p></div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--l1)"></i>추천 장소</span>
+      <span><i class="dot ring"></i>가까운 지하철역</span>
+    </div>
+  </section>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js?v=20261203"></script>
+</body>
+</html>

@@ -1,0 +1,656 @@
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00411", "name": "용양봉저정 공원", "grade": 1, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00462", "name": "노들섬복합문화공간", "grade": 2, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00420", "name": "하늘공원(월드컵공원내)", "grade": 2, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00415", "name": "서울함 공원", "grade": 2, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00467", "name": "불광근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00435", "name": "달맞이근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00445", "name": "송파나루근린공원(석촌호수)", "grade": 0, "needs_review": true}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00368", "name": "염창근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00436", "name": "서울숲", "grade": 2, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P01629", "name": "이촌한강공원", "grade": 2, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P01630", "name": "한강대교", "grade": 0, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P01627", "name": "여의도한강공원 물빛광장", "grade": 1, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00816", "name": "한강플플", "grade": 0, "needs_review": false}
+{"qid": "dev-001", "question": "한강 근처 산책하기 좋은 공원", "pid": "P00429", "name": "방배근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00056", "name": "김가네순대국", "grade": 1, "needs_review": true}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00055", "name": "30년전통마장동먹자골목", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00057", "name": "로데오거리", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00058", "name": "장안평자동차용품거리", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P02101", "name": "레온갤러리 성수스트릿", "grade": 1, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P02056", "name": "갤러리 지하", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00113", "name": "덕수궁 돌담길", "grade": 0, "needs_review": true}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P01133", "name": "공씨책방", "grade": 0, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P01639", "name": "서울시립미술관 서소문본관", "grade": 0, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00376", "name": "서울어린이대공원 팔각당 오름광장", "grade": 1, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00411", "name": "용양봉저정 공원", "grade": 1, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00472", "name": "광화문광장(광화문)", "grade": 1, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P01629", "name": "이촌한강공원", "grade": 1, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P01619", "name": "반포대교 달빛무지개 분수", "grade": 2, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P01617", "name": "성산대교", "grade": 0, "needs_review": true}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00935", "name": "N서울타워", "grade": 2, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00415", "name": "서울함 공원", "grade": 0, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01449", "name": "세계골프역사박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01600", "name": "배재학당역사박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01586", "name": "한국불교역사 문화기념관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01602", "name": "서소문성지 역사박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01580", "name": "전태일기념관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00422", "name": "독립근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01277", "name": "동양서림", "grade": 0, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01043", "name": "배재고등학교 아펜젤러 기념관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01601", "name": "샬트르성바오로수녀회 역사박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01482", "name": "사육신역사관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01266", "name": "대한민국역사박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01550", "name": "돈의문역사관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01531", "name": "식민지역사박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P01477", "name": "경희대학교한의학역사박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00976", "name": "서울역사박물관 경교장(사적 제465호)", "grade": 2, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00906", "name": "서울역사편찬원", "grade": 1, "needs_review": true}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00540", "name": "우리역사문화도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00541", "name": "한국점자도서관", "grade": 1, "needs_review": true}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P02134", "name": "BHAK", "grade": 0, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00639", "name": "다울작은도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00698", "name": "소나무언덕3호도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00770", "name": "양원숲속도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00762", "name": "느티나무어린이도서관", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00654", "name": "남가좌새롬어린이도서관", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00503", "name": "강남구립못골도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00597", "name": "금천구립독산도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00595", "name": "금천구립가산도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00708", "name": "개울건강도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00704", "name": "송파위례도서관", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01536", "name": "다문화박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01450", "name": "코리아나 화장박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01608", "name": "초전섬유 퀼트박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01504", "name": "전기박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01519", "name": "서울백제어린이박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01541", "name": "가회민화박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01458", "name": "허준박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01549", "name": "돈의문박물관마을", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01473", "name": "둘리뮤지엄", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01487", "name": "전쟁과여성인권박물관", "grade": 0, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01462", "name": "서울상상나라", "grade": 2, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01452", "name": "피규어뮤지엄더블유", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01605", "name": "이화박물관", "grade": 0, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P01551", "name": "떡박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P00320", "name": "종로 아이들극장", "grade": 0, "needs_review": false}
+{"qid": "dev-010", "question": "아이랑 체험할 수 있는 박물관", "pid": "P00615", "name": "도봉아이나라도서관", "grade": 0, "needs_review": false}
+{"qid": "dev-021", "question": "에펠탑 입장료", "pid": "P00456", "name": "파리근린공원", "grade": 1, "needs_review": true}
+{"qid": "dev-021", "question": "에펠탑 입장료", "pid": "P00981", "name": "쌀롱드무지끄", "grade": 0, "needs_review": false}
+{"qid": "dev-021", "question": "에펠탑 입장료", "pid": "P01553", "name": "목인박물관 목석원", "grade": 0, "needs_review": false}
+{"qid": "dev-021", "question": "에펠탑 입장료", "pid": "P01504", "name": "전기박물관", "grade": 0, "needs_review": false}
+{"qid": "dev-021", "question": "에펠탑 입장료", "pid": "P00843", "name": "평화문화진지", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P00244", "name": "롯데월드 가든스테이지", "grade": 1, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P01434", "name": "한국의 집", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P00445", "name": "송파나루근린공원(석촌호수)", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P01186", "name": "석촌호수", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P00245", "name": "롯데콘서트홀", "grade": 1, "needs_review": true}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P01211", "name": "남산서울타워", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P01619", "name": "반포대교 달빛무지개 분수", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P00247", "name": "서울놀이마당", "grade": 0, "needs_review": false}
+{"qid": "dev-023", "question": "롯데월드 운영시간", "pid": "P00826", "name": "금천정원지원센터", "grade": 0, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00991", "name": "종로구민회관", "grade": 2, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00477", "name": "사직근린공원", "grade": 1, "needs_review": true}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00158", "name": "강북문화예술회관", "grade": 0, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00793", "name": "온조대왕문화체육관", "grade": 0, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00781", "name": "강남스포츠문화센터", "grade": 0, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00320", "name": "종로 아이들극장", "grade": 0, "needs_review": false}
+{"qid": "dev-024", "question": "종로구 수영장", "pid": "P00478", "name": "삼청근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02221", "name": "아트사이드 갤러리", "grade": 0, "needs_review": true}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02162", "name": "57th갤러리", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02225", "name": "인사1010 갤러리", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02204", "name": "미림아트", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02173", "name": "갤러리 룩스", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02178", "name": "갤러리240", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01052", "name": "김용기 과자점", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01506", "name": "서울하수도과학관", "grade": 2, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01085", "name": "소라분식", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01184", "name": "한국과학기술연구원 역사관", "grade": 1, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02235", "name": "탑골미술관(서울노인복지센터)", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02176", "name": "갤러리 안터 공간 눈빛", "grade": 0, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01538", "name": "은평역사한옥박물관", "grade": 2, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01008", "name": "남산골한옥마을", "grade": 2, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P00968", "name": "북촌한옥역사관", "grade": 2, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P00619", "name": "원당마을한옥도서관", "grade": 1, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01559", "name": "북촌한옥청", "grade": 2, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01171", "name": "보문동 일대 한옥밀집지역", "grade": 1, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01166", "name": "동소문동2가 한옥밀집지역", "grade": 1, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01294", "name": "서촌 한옥밀집지역", "grade": 2, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01100", "name": "제기동 상업용 한옥밀집지역", "grade": 1, "needs_review": false}
+{"qid": "dev-031", "question": "한옥 구경할 만한 곳", "pid": "P01280", "name": "명륜동 한옥밀집지역", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00003", "name": "신의주찹쌀순대", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00080", "name": "신의주찹쌀순대영등포구청역점", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00043", "name": "신촌명물순대", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00056", "name": "김가네순대국", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00009", "name": "병천토속순대", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00023", "name": "서울신림동민속순대타운", "grade": 2, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P00008", "name": "당리순대국", "grade": 1, "needs_review": false}
+{"qid": "dev-032", "question": "순대 맛집 골목", "pid": "P01199", "name": "삼거리먼지막순대국", "grade": 1, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00446", "name": "아시아근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00468", "name": "서오능도시자연공원", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00463", "name": "용산가족공원", "grade": 2, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00419", "name": "월드컵공원", "grade": 2, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00320", "name": "종로 아이들극장", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P01061", "name": "어린이대공원", "grade": 2, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P01608", "name": "초전섬유 퀼트박물관", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00374", "name": "서울어린이대공원 내 서울상상나라", "grade": 1, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00422", "name": "독립근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00487", "name": "남산공원 백범광장- 서울한양도성 성곽", "grade": 2, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00486", "name": "남산공원", "grade": 2, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00473", "name": "낙산공원 - 한양도성 성곽길", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00474", "name": "낙산근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00483", "name": "인왕산도시자연공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P01353", "name": "남산 범바위", "grade": 1, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P01210", "name": "남산도서관", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P01211", "name": "남산서울타워", "grade": 1, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01556", "name": "북촌동양문화박물관", "grade": 1, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01557", "name": "북촌박물관", "grade": 1, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01558", "name": "북촌생활사박물관", "grade": 1, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01008", "name": "남산골한옥마을", "grade": 0, "needs_review": true}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P00968", "name": "북촌한옥역사관", "grade": 2, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01559", "name": "북촌한옥청", "grade": 2, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01287", "name": "북촌 한옥밀집지역", "grade": 2, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P00966", "name": "북촌문화센터", "grade": 2, "needs_review": false}
+{"qid": "test-002", "question": "인사동 전통찻집", "pid": "P01318", "name": "인사동 한옥밀집지역", "grade": 1, "needs_review": false}
+{"qid": "test-002", "question": "인사동 전통찻집", "pid": "P01328", "name": "카페 귀천", "grade": 2, "needs_review": false}
+{"qid": "test-002", "question": "인사동 전통찻집", "pid": "P01292", "name": "서울서둘째로잘하는집", "grade": 1, "needs_review": true}
+{"qid": "test-002", "question": "인사동 전통찻집", "pid": "P01296", "name": "선천집", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00513", "name": "국립어린이청소년 도서관", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00374", "name": "서울어린이대공원 내 서울상상나라", "grade": 1, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00375", "name": "서울어린이대공원 음악분수", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00376", "name": "서울어린이대공원 팔각당 오름광장", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00835", "name": "서울시립과학관", "grade": 2, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P01506", "name": "서울하수도과학관", "grade": 2, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P02017", "name": "아트301", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P00839", "name": "서울로봇인공지능과학관", "grade": 2, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P01383", "name": "서울특별시교육청 교육연구정보원(구 남산어린이회관)", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P02032", "name": "북서울꿈의숲 상상톡톡미술관", "grade": 0, "needs_review": false}
+{"qid": "test-003", "question": "어린이 과학관", "pid": "P02113", "name": "성북어린이미술관 꿈자람", "grade": 0, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02243", "name": "한국공예문화진흥원", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02181", "name": "갤러리미즈", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02005", "name": "김영섭사진화랑", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02039", "name": "서울시립 남서울미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02113", "name": "성북어린이미술관 꿈자람", "grade": 0, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02196", "name": "대림미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02144", "name": "리움미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02213", "name": "세화미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02191", "name": "국립현대미술관 서울", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02034", "name": "겸재정선미술관", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02048", "name": "서울시립 북서울미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02204", "name": "미림아트", "grade": 0, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02047", "name": "서울과학기술대학교 미술관", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02253", "name": "갤러리 신당", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02180", "name": "갤러리단정", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02079", "name": "갤러리 히든플레이스", "grade": 1, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02218", "name": "아르코미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02050", "name": "서울시립 사진미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P02229", "name": "자하미술관", "grade": 2, "needs_review": false}
+{"qid": "test-004", "question": "미술관 데이트", "pid": "P00243", "name": "디너씨어터 잠실", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P01383", "name": "서울특별시교육청 교육연구정보원(구 남산어린이회관)", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P01211", "name": "남산서울타워", "grade": 2, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P02181", "name": "갤러리미즈", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00411", "name": "용양봉저정 공원", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00450", "name": "천마근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00434", "name": "금호근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00486", "name": "남산공원", "grade": 1, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00474", "name": "낙산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00441", "name": "성북근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00264", "name": "블루스퀘어", "grade": 0, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P01611", "name": "광진교 8번가", "grade": 0, "needs_review": false}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00436", "name": "서울숲", "grade": 2, "needs_review": false}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00357", "name": "북서울꿈의숲", "grade": 0, "needs_review": true}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00229", "name": "서울숲 스튜디오301", "grade": 0, "needs_review": false}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00892", "name": "언더스탠드에비뉴", "grade": 1, "needs_review": false}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00362", "name": "궁산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-006", "question": "서울숲 산책", "pid": "P00376", "name": "서울어린이대공원 팔각당 오름광장", "grade": 0, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00491", "name": "청계천", "grade": 2, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00436", "name": "서울숲", "grade": 0, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00479", "name": "세종로공원", "grade": 0, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P01324", "name": "청계천 헌책방거리", "grade": 1, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P01508", "name": "청계천박물관", "grade": 1, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00124", "name": "청계천헌책방거리", "grade": 1, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00433", "name": "청계산도시자연공원", "grade": 0, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P00018", "name": "한강자전거도로(강서지구)", "grade": 2, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P00013", "name": "한강자전거도로(광나루지구)", "grade": 2, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P01613", "name": "뚝섬 자벌레(한강이야기전시관)", "grade": 1, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P01630", "name": "한강대교", "grade": 0, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P00459", "name": "여의도근린공원", "grade": 1, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P01429", "name": "퇴계로 오토바이 거리", "grade": 0, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P00815", "name": "한강이야기전시관", "grade": 0, "needs_review": false}
+{"qid": "test-008", "question": "한강 자전거 타기 좋은 곳", "pid": "P01629", "name": "이촌한강공원", "grade": 1, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P02264", "name": "조선일보미술관", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01244", "name": "NH농협은행 종로금융센터(구 조선일보,조선중앙일보 사옥)", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01038", "name": "조선화랑", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01421", "name": "조선요리법", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01579", "name": "인사도시유적전시관", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01357", "name": "대한체육회관", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01460", "name": "호림박물관(신림본관)", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01448", "name": "선정릉", "grade": 2, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01543", "name": "경희궁", "grade": 0, "needs_review": true}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01026", "name": "한양도성 유적전시관", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01384", "name": "석호정", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P01522", "name": "한성백제박물관", "grade": 0, "needs_review": false}
+{"qid": "test-009", "question": "조선 왕릉", "pid": "P00989", "name": "의정부지 역사유적광장", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01495", "name": "서대문형무소역사관", "grade": 2, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01449", "name": "세계골프역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01600", "name": "배재학당역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01586", "name": "한국불교역사 문화기념관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01578", "name": "이회영기념관", "grade": 2, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01493", "name": "국립대한민국임시정부기념관", "grade": 2, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01598", "name": "동대문운동장기념관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01580", "name": "전태일기념관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01531", "name": "식민지역사박물관", "grade": 2, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01601", "name": "샬트르성바오로수녀회 역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01602", "name": "서소문성지 역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01533", "name": "용산역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-010", "question": "독립운동 역사 기념관", "pid": "P01442", "name": "망우역사문화공원", "grade": 1, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01534", "name": "전쟁기념관", "grade": 2, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01487", "name": "전쟁과여성인권박물관", "grade": 1, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01449", "name": "세계골프역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01565", "name": "서울공예박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01558", "name": "북촌생활사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01480", "name": "서울약령시한의약박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01603", "name": "서울도시건축전시관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01593", "name": "국토발전전시관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01531", "name": "식민지역사박물관", "grade": 1, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01532", "name": "용산도시기억전시관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01498", "name": "이화여자대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01512", "name": "동덕여자대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P01283", "name": "민주화운동 관련 사료군", "grade": 0, "needs_review": false}
+{"qid": "test-011", "question": "전쟁 관련 박물관", "pid": "P02191", "name": "국립현대미술관 서울", "grade": 0, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P01995", "name": "K현대미술관", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02191", "name": "국립현대미술관 서울", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02254", "name": "국립현대미술관 덕수궁", "grade": 1, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02181", "name": "갤러리미즈", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02189", "name": "관훈갤러리", "grade": 1, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02241", "name": "하랑갤러리", "grade": 1, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02166", "name": "OCI미술관", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02146", "name": "상업화랑 용산", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02184", "name": "갤러리현대", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02206", "name": "미오갤러리", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02079", "name": "갤러리 히든플레이스", "grade": 1, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02143", "name": "디멘션크리에이션", "grade": 2, "needs_review": false}
+{"qid": "test-012", "question": "현대미술 전시", "pid": "P02131", "name": "케이움 갤러리", "grade": 1, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02005", "name": "김영섭사진화랑", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02050", "name": "서울시립 사진미술관", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02124", "name": "뮤지엄한미 방이", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02196", "name": "대림미술관", "grade": 1, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02263", "name": "와이아트 갤러리", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02177", "name": "갤러리 인덱스", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02173", "name": "갤러리 룩스", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02072", "name": "전시공간", "grade": 0, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02101", "name": "레온갤러리 성수스트릿", "grade": 0, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P02135", "name": "KP Gallery", "grade": 2, "needs_review": false}
+{"qid": "test-013", "question": "사진 전시 갤러리", "pid": "P01040", "name": "허바허바사진관", "grade": 1, "needs_review": true}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00321", "name": "클래식고택 디토", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00245", "name": "롯데콘서트홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00139", "name": "국제아트홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00143", "name": "삼익아트홀", "grade": 1, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00268", "name": "일신홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00202", "name": "콘서트홀 나누", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00233", "name": "헤르만아트홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00260", "name": "국립중앙박물관 극장 용", "grade": 1, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00338", "name": "푸르지오 아트홀", "grade": 1, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00194", "name": "원불교 소태산홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00225", "name": "영산양재홀", "grade": 2, "needs_review": false}
+{"qid": "test-014", "question": "클래식 공연장", "pid": "P00885", "name": "칸타빌레 클래식", "grade": 0, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00182", "name": "금천뮤지컬센터", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00288", "name": "두산아트센터 연강홀", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00322", "name": "파랑새극장", "grade": 1, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00264", "name": "블루스퀘어", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00308", "name": "씨어터쿰", "grade": 1, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00293", "name": "마루아트홀", "grade": 1, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00246", "name": "샤롯데씨어터", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00315", "name": "예스24스테이지", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00310", "name": "엠스테이지", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00337", "name": "충무아트센터", "grade": 2, "needs_review": false}
+{"qid": "test-015", "question": "뮤지컬 공연장", "pid": "P00285", "name": "대학로티오엠", "grade": 1, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00324", "name": "해바라기 소극장", "grade": 2, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00304", "name": "소극장 공유", "grade": 2, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00311", "name": "연우소극장", "grade": 2, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00199", "name": "소극장 산울림", "grade": 2, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00330", "name": "동국대학교서울캠퍼스 이해랑예술극장", "grade": 1, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00188", "name": "극단 대학로극장", "grade": 1, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00327", "name": "국립극단 명동예술극장", "grade": 1, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00305", "name": "소극장 혜화당", "grade": 2, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00289", "name": "드림시어터 소극장", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00513", "name": "국립어린이청소년 도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00703", "name": "송파어린이영어도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00702", "name": "송파어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00762", "name": "느티나무어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00675", "name": "성동구립용답도서관", "grade": 1, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00543", "name": "강북문화정보도서관", "grade": 1, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00615", "name": "도봉아이나라도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00544", "name": "강북청소년문화정보도서관", "grade": 1, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00628", "name": "이문어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00578", "name": "구로구립궁동어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00753", "name": "어린이청소년 국학도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00685", "name": "아리랑어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00600", "name": "노원어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01440", "name": "황학동 만물시장", "grade": 2, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01097", "name": "서울풍물시장", "grade": 2, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01845", "name": "마장축산물시장", "grade": 0, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01989", "name": "장미꽃빛거리 골목형상점가", "grade": 0, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01981", "name": "면목시장(카멜리아쇼핑센타)", "grade": 0, "needs_review": false}
+{"qid": "test-018", "question": "벼룩시장 구경", "pid": "P01783", "name": "이문제일시장", "grade": 0, "needs_review": false}
+{"qid": "test-019", "question": "수산시장", "pid": "P01801", "name": "노량진수산시장골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-019", "question": "수산시장", "pid": "P01791", "name": "청량리수산시장", "grade": 2, "needs_review": false}
+{"qid": "test-019", "question": "수산시장", "pid": "P01676", "name": "강서수산시장 골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-019", "question": "수산시장", "pid": "P01109", "name": "노량진 수산시장", "grade": 2, "needs_review": false}
+{"qid": "test-019", "question": "수산시장", "pid": "P01662", "name": "수유재래시장", "grade": 0, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01096", "name": "서울약령시", "grade": 2, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01480", "name": "서울약령시한의약박물관", "grade": 1, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01041", "name": "노옥당약업사", "grade": 1, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01292", "name": "서울서둘째로잘하는집", "grade": 0, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01724", "name": "자양한강전통시장", "grade": 0, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01778", "name": "서울약령시장", "grade": 2, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01644", "name": "도곡시장", "grade": 0, "needs_review": false}
+{"qid": "test-020", "question": "한약재 시장", "pid": "P01662", "name": "수유재래시장", "grade": 0, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P00090", "name": "불광동먹자골목", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P00021", "name": "봉천동먹자골목", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P00050", "name": "방배역먹자골목", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P00048", "name": "강남역먹자골목", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P00055", "name": "30년전통마장동먹자골목", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P01680", "name": "공항동 먹자골목 골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P01675", "name": "강서구청먹자골목 골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P01740", "name": "오류골먹자골목 골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-021", "question": "먹자골목", "pid": "P01916", "name": "불광먹자골목형상점가", "grade": 2, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00051", "name": "서래마을카페거리", "grade": 2, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00005", "name": "압구정카페골목", "grade": 2, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00049", "name": "방배동카페골목", "grade": 2, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00047", "name": "이대앞사주카페거리", "grade": 1, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00097", "name": "대학로카페거리", "grade": 2, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P00881", "name": "앤스 갤러리 카페(Ns Cafe)", "grade": 0, "needs_review": false}
+{"qid": "test-022", "question": "카페 거리", "pid": "P01328", "name": "카페 귀천", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01560", "name": "불교중앙박물관", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01542", "name": "경복궁 수정전", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01247", "name": "계동 48-12 건물군", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01258", "name": "금박연", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01634", "name": "창경궁", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01636", "name": "덕수궁", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01594", "name": "군기시유적전시실", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01635", "name": "창덕궁", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01321", "name": "지하철 경복궁 역사", "grade": 0, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01543", "name": "경희궁", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01584", "name": "창덕궁 인정전", "grade": 2, "needs_review": false}
+{"qid": "test-023", "question": "조선시대 궁궐", "pid": "P01582", "name": "창덕궁 낙선재", "grade": 2, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P00473", "name": "낙산공원 - 한양도성 성곽길", "grade": 2, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P00487", "name": "남산공원 백범광장- 서울한양도성 성곽", "grade": 2, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P00485", "name": "흥인지문공원", "grade": 2, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P01026", "name": "한양도성 유적전시관", "grade": 1, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P01588", "name": "한양도성 혜화동 전시안내센터", "grade": 1, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P01589", "name": "한양도성박물관", "grade": 1, "needs_review": false}
+{"qid": "test-024", "question": "한양도성 성곽길 산책", "pid": "P00439", "name": "개운산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-025", "question": "분수 쇼 보러 갈 곳", "pid": "P00375", "name": "서울어린이대공원 음악분수", "grade": 2, "needs_review": false}
+{"qid": "test-025", "question": "분수 쇼 보러 갈 곳", "pid": "P01612", "name": "뚝섬 음악분수", "grade": 2, "needs_review": false}
+{"qid": "test-025", "question": "분수 쇼 보러 갈 곳", "pid": "P01619", "name": "반포대교 달빛무지개 분수", "grade": 2, "needs_review": false}
+{"qid": "test-025", "question": "분수 쇼 보러 갈 곳", "pid": "P01615", "name": "난지거울분수", "grade": 1, "needs_review": false}
+{"qid": "test-025", "question": "분수 쇼 보러 갈 곳", "pid": "P00456", "name": "파리근린공원", "grade": 1, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P00967", "name": "북촌전통공예체험관", "grade": 2, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P00848", "name": "서울풍물시장 전통문화체험관", "grade": 2, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P02094", "name": "유리지공예관", "grade": 1, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P02243", "name": "한국공예문화진흥원", "grade": 1, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P02164", "name": "KCDF갤러리", "grade": 1, "needs_review": false}
+{"qid": "test-026", "question": "전통 공예 체험", "pid": "P01565", "name": "서울공예박물관", "grade": 1, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P02197", "name": "더 소호", "grade": 1, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P01535", "name": "한익환서울아트박물관", "grade": 2, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P01575", "name": "영인문학관", "grade": 0, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P01460", "name": "호림박물관(신림본관)", "grade": 2, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P02034", "name": "겸재정선미술관", "grade": 0, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P02072", "name": "전시공간", "grade": 0, "needs_review": false}
+{"qid": "test-027", "question": "도자기 전시", "pid": "P02248", "name": "환기미술관", "grade": 0, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01600", "name": "배재학당역사박물관", "grade": 2, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01533", "name": "용산역사박물관", "grade": 2, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01578", "name": "이회영기념관", "grade": 0, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01302", "name": "아르코 예술극장", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01250", "name": "관철동의 도시조직", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01327", "name": "체부동 성결교회", "grade": 2, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01351", "name": "남대문교회", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01242", "name": "31빌딩(구 삼일로빌딩)", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01248", "name": "공공일호(구 샘터사옥)", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01393", "name": "쌍용빌딩", "grade": 1, "needs_review": false}
+{"qid": "test-028", "question": "근대 건축물", "pid": "P01091", "name": "덕성여자대학교 예술관", "grade": 1, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P00972", "name": "서울무형유산교육전시장", "grade": 0, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01077", "name": "구로공단 노동자생활 체험관 (순이의 집)", "grade": 1, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P00975", "name": "서울생활문화센터 체부", "grade": 0, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01306", "name": "옛날집 낙원아구찜", "grade": 1, "needs_review": true}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01159", "name": "성수목욕탕", "grade": 2, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P00849", "name": "서울풍물시장 청춘일번가", "grade": 1, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01124", "name": "성우이용원", "grade": 2, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01281", "name": "미일이발관", "grade": 2, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01417", "name": "전차구경", "grade": 0, "needs_review": false}
+{"qid": "test-029", "question": "옛날 목욕탕이나 이발소 같은 생활 유산", "pid": "P01187", "name": "일광방앗간", "grade": 1, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01406", "name": "은호식당", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P02116", "name": "오래된집", "grade": 0, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01139", "name": "연남서식당", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01310", "name": "유진식당", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01314", "name": "이문설농탕", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01394", "name": "안동장", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01550", "name": "돈의문역사관", "grade": 0, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01127", "name": "연남동 기사식당 거리", "grade": 1, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01177", "name": "쌍다리 식당", "grade": 2, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P00124", "name": "청계천헌책방거리", "grade": 2, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P01324", "name": "청계천 헌책방거리", "grade": 2, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P01224", "name": "이태원북스(구 포린북스토어)", "grade": 1, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P00907", "name": "서울책보고", "grade": 2, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P00002", "name": "논현동포차골목", "grade": 0, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P00092", "name": "응암동감자탕골목", "grade": 0, "needs_review": false}
+{"qid": "test-031", "question": "헌책방 골목", "pid": "P00035", "name": "공덕동족발골목", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01445", "name": "경운박물관", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01523", "name": "한생연생명과학박물관", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01570", "name": "세계장신구박물관", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01015", "name": "비더비(B the B)", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00356", "name": "허브천문공원", "grade": 1, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01997", "name": "갤러리 508", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00157", "name": "호원아트홀", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00222", "name": "서리풀 아트홀", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01001", "name": "홍익대 대학로 아트센터", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00369", "name": "우장산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00469", "name": "신사근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01563", "name": "서울 명륜동 장면 가옥", "grade": 0, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P00367", "name": "서울식물원", "grade": 2, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P01200", "name": "선유도공원", "grade": 1, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P01634", "name": "창경궁", "grade": 1, "needs_review": true}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P01474", "name": "함석헌기념관", "grade": 0, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P00396", "name": "서울창포원", "grade": 1, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P00436", "name": "서울숲", "grade": 0, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P00457", "name": "선유도근린공원", "grade": 1, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P00356", "name": "허브천문공원", "grade": 0, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00159", "name": "강북솔밭국악당", "grade": 2, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00335", "name": "서울남산국악당", "grade": 2, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00299", "name": "서울돈화문국악당", "grade": 2, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00143", "name": "삼익아트홀", "grade": 0, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00154", "name": "한국문화의집 KOUS", "grade": 2, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P00183", "name": "문화공간아이원", "grade": 1, "needs_review": false}
+{"qid": "test-034", "question": "국악 공연", "pid": "P01146", "name": "국립국악원", "grade": 2, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P01473", "name": "둘리뮤지엄", "grade": 2, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P02071", "name": "월리를 찾아라 체험관 플레이스3", "grade": 1, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P02070", "name": "월리를 찾아라 체험관 플레이스2", "grade": 1, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P02069", "name": "월리를 찾아라 체험관", "grade": 1, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P01452", "name": "피규어뮤지엄더블유", "grade": 1, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P01536", "name": "다문화박물관", "grade": 0, "needs_review": false}
+{"qid": "test-035", "question": "만화 캐릭터 박물관", "pid": "P01551", "name": "떡박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01536", "name": "다문화박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01492", "name": "고촌이종근기념관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01546", "name": "국립고궁박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01607", "name": "종이나라박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01501", "name": "국립국악박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01457", "name": "기생충박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01468", "name": "서울여자대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01509", "name": "고려대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01452", "name": "피규어뮤지엄더블유", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01472", "name": "덕성여자대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01510", "name": "국민대학교 명원박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01491", "name": "홍익대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01605", "name": "이화박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01498", "name": "이화여자대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01461", "name": "건국대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01445", "name": "경운박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01466", "name": "삼육대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00429", "name": "방배근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00411", "name": "용양봉저정 공원", "grade": 1, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00434", "name": "금호근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00474", "name": "낙산근린공원", "grade": 2, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00450", "name": "천마근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00430", "name": "서리풀근린공원", "grade": 2, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00357", "name": "북서울꿈의숲", "grade": 1, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00419", "name": "월드컵공원", "grade": 1, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00457", "name": "선유도근린공원", "grade": 1, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00486", "name": "남산공원", "grade": 2, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00386", "name": "금천폭포근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00385", "name": "금천체육공원(관악산)", "grade": 0, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P01128", "name": "월드컵공원(노을공원, 하늘공원)", "grade": 2, "needs_review": false}
+{"qid": "test-037", "question": "전망 좋은 공원", "pid": "P00379", "name": "개웅산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P00159", "name": "강북솔밭국악당", "grade": 1, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P00299", "name": "서울돈화문국악당", "grade": 1, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P00848", "name": "서울풍물시장 전통문화체험관", "grade": 1, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P00335", "name": "서울남산국악당", "grade": 1, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P01501", "name": "국립국악박물관", "grade": 2, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P00154", "name": "한국문화의집 KOUS", "grade": 1, "needs_review": false}
+{"qid": "test-038", "question": "국악 체험", "pid": "P01146", "name": "국립국악원", "grade": 2, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01551", "name": "떡박물관", "grade": 2, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P00935", "name": "N서울타워", "grade": 2, "needs_review": false}
+{"qid": "test-005", "question": "남산타워 전망", "pid": "P01232", "name": "해방촌 108계단", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01383", "name": "서울특별시교육청 교육연구정보원(구 남산어린이회관)", "grade": 0, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00362", "name": "궁산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-007", "question": "청계천 산책", "pid": "P00474", "name": "낙산근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-033", "question": "식물원 온실", "pid": "P01499", "name": "이화여자대학교 자연사박물관", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00429", "name": "방배근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-002", "question": "데이트하기 좋은 성수동 거리", "pid": "P00801", "name": "코엑스마곡", "grade": 0, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00225", "name": "영산양재홀", "grade": 0, "needs_review": false}
+{"qid": "dev-008", "question": "역사 공부할 수 있는 곳", "pid": "P00442", "name": "청량공원", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P01253", "name": "교보문고 광화문점", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00820", "name": "서울아트책보고", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00702", "name": "송파어린이도서관", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P01623", "name": "송파책박물관", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00714", "name": "양천공원 책쉼터", "grade": 1, "needs_review": false}
+{"qid": "dev-009", "question": "조용히 책 읽을 수 있는 곳", "pid": "P00907", "name": "서울책보고", "grade": 1, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02244", "name": "한벽원미술관", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02185", "name": "경인미술관", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02175", "name": "갤러리 모나리자 산촌", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01284", "name": "박인당", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01300", "name": "수도약국", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00376", "name": "서울어린이대공원 팔각당 오름광장", "grade": 1, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00497", "name": "중랑캠핑숲", "grade": 2, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00447", "name": "오금근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00349", "name": "청담근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00156", "name": "강동어린이회관아이누리홀", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00615", "name": "도봉아이나라도서관", "grade": 0, "needs_review": false}
+{"qid": "dev-033", "question": "아이랑 갈 만한 넓은 공원", "pid": "P00257", "name": "본아이에프 와이피센터 본아카데미홀", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00377", "name": "서울어린이대공원 후문 선형공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00365", "name": "방화근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00344", "name": "도곡근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00439", "name": "개운산근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00469", "name": "신사근린공원", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00413", "name": "경의선숲길", "grade": 0, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P00112", "name": "남산공원북측순환도로", "grade": 2, "needs_review": false}
+{"qid": "dev-034", "question": "남산 산책로", "pid": "P01355", "name": "남산원 본관", "grade": 0, "needs_review": false}
+{"qid": "test-001", "question": "북촌 한옥마을", "pid": "P01247", "name": "계동 48-12 건물군", "grade": 1, "needs_review": false}
+{"qid": "test-016", "question": "소극장 연극", "pid": "P00329", "name": "국립정동극장 세실", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00692", "name": "해오름도서관", "grade": 1, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00731", "name": "용암어린이영어도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00749", "name": "서울특별시교육청 어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00551", "name": "강서구립길꽃어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-017", "question": "어린이 도서관", "pid": "P00640", "name": "대방어린이도서관", "grade": 2, "needs_review": false}
+{"qid": "test-030", "question": "오래된 노포 식당", "pid": "P01160", "name": "왕십리 대도식당", "grade": 2, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P02090", "name": "스페이스 이수", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01318", "name": "인사동 한옥밀집지역", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01382", "name": "서울침례교회", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P00352", "name": "명일근린공원", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01749", "name": "아름다운 별장거리", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01595", "name": "농업박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01554", "name": "뮤지엄김치간", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01540", "name": "가톨릭대학교 전례박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01562", "name": "상명대학교 박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01523", "name": "한생연생명과학박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01288", "name": "비원떡집", "grade": 1, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01308", "name": "원조 할머니 기름 떡볶이", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01263", "name": "낙원떡집", "grade": 1, "needs_review": false}
+{"qid": "holdout-008", "question": "중고차 시장", "pid": "P01161", "name": "장안평 중고자동차매매시장", "grade": 2, "needs_review": true}
+{"qid": "holdout-008", "question": "중고차 시장", "pid": "P01718", "name": "신성전통시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-008", "question": "중고차 시장", "pid": "P01981", "name": "면목시장(카멜리아쇼핑센타)", "grade": 0, "needs_review": true}
+{"qid": "holdout-008", "question": "중고차 시장", "pid": "P01717", "name": "신성시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-008", "question": "중고차 시장", "pid": "P01980", "name": "면목시장(골목형)", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01104", "name": "청량리 청과물시장", "grade": 2, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01219", "name": "용산전자상가(선인상가 21, 22동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01218", "name": "용산전자상가(나진상가 12, 13, 17, 18, 19, 20동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01220", "name": "용산전자상가(원효전자상가)", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01185", "name": "가락시장", "grade": 2, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01100", "name": "제기동 상업용 한옥밀집지역", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01790", "name": "청량리농수산물시장", "grade": 2, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01791", "name": "청량리수산시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01794", "name": "청량종합도매시장", "grade": 1, "needs_review": true}
+{"qid": "holdout-009", "question": "청과물 시장", "pid": "P01845", "name": "마장축산물시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01899", "name": "영등포시장기계공구상가", "grade": 2, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01970", "name": "청계천공구상가", "grade": 2, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01068", "name": "구로기계공구상가", "grade": 2, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01234", "name": "불광대장간", "grade": 1, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01724", "name": "자양한강전통시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-010", "question": "기계 공구 시장", "pid": "P01718", "name": "신성전통시장", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01264", "name": "낙원악기상가", "grade": 2, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01220", "name": "용산전자상가(원효전자상가)", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01271", "name": "동대문신발종합상가(A동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01272", "name": "동대문신발종합상가(B동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P00974", "name": "서울생활문화센터 낙원", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P00887", "name": "파르티타", "grade": 1, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01219", "name": "용산전자상가(선인상가 21, 22동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-011", "question": "악기 상가 구경", "pid": "P01218", "name": "용산전자상가(나진상가 12, 13, 17, 18, 19, 20동)", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01554", "name": "뮤지엄김치간", "grade": 2, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01085", "name": "소라분식", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01426", "name": "진주회관", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01262", "name": "김태길 가옥", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01505", "name": "한국분재박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01502", "name": "매헌윤봉길의사기념관", "grade": 0, "needs_review": true}
+{"qid": "holdout-012", "question": "김치 박물관", "pid": "P01528", "name": "백범김구기념관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01610", "name": "한국은행 화폐박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01525", "name": "국립중앙박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01461", "name": "건국대학교 박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01604", "name": "안중근의사기념관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01500", "name": "관문사 성보 박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01473", "name": "둘리뮤지엄", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01501", "name": "국립국악박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01457", "name": "기생충박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01571", "name": "세종충무공이야기", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01561", "name": "삼성출판박물관", "grade": 2, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01607", "name": "종이나라박물관", "grade": 1, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01491", "name": "홍익대학교 박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01445", "name": "경운박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01468", "name": "서울여자대학교 박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01623", "name": "송파책박물관", "grade": 2, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P00820", "name": "서울아트책보고", "grade": 1, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P00714", "name": "양천공원 책쉼터", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P00907", "name": "서울책보고", "grade": 1, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00081", "name": "안양천제방벚꽃길", "grade": 2, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00068", "name": "꽃향기와새소리의거리", "grade": 2, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00113", "name": "덕수궁 돌담길", "grade": 1, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00002", "name": "논현동포차골목", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00115", "name": "명동거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00127", "name": "콴챈루거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00096", "name": "대학로거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00014", "name": "둘레길1구간", "grade": 1, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00084", "name": "꼼데가르송길", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00088", "name": "해맞이길", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00097", "name": "대학로카페거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00109", "name": "필리핀거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00708", "name": "개울건강도서관", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P01989", "name": "장미꽃빛거리 골목형상점가", "grade": 2, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00551", "name": "강서구립길꽃어린이도서관", "grade": 0, "needs_review": true}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P01256", "name": "국선옻칠", "grade": 0, "needs_review": false}
+{"qid": "test-032", "question": "천문대 별 보기", "pid": "P01197", "name": "만남의광장", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01601", "name": "샬트르성바오로수녀회 역사박물관", "grade": 0, "needs_review": false}
+{"qid": "test-036", "question": "떡 박물관", "pid": "P01239", "name": "청일집", "grade": 0, "needs_review": false}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01536", "name": "다문화박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01492", "name": "고촌이종근기념관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01546", "name": "국립고궁박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01465", "name": "평강성서유물박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01570", "name": "세계장신구박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01566", "name": "서울교육박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-013", "question": "책 박물관", "pid": "P01605", "name": "이화박물관", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00003", "name": "신의주찹쌀순대", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00125", "name": "초동길", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00128", "name": "페인트도배전문거리", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P02056", "name": "갤러리 지하", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P01417", "name": "전차구경", "grade": 0, "needs_review": true}
+{"qid": "holdout-014", "question": "꽃 구경하기 좋은 거리", "pid": "P00320", "name": "종로 아이들극장", "grade": 0, "needs_review": true}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P00435", "name": "달맞이근린공원", "grade": 1, "needs_review": false}
+{"qid": "dev-007", "question": "서울 야경 명소", "pid": "P01260", "name": "김봉수 작명소", "grade": 0, "needs_review": false}
+{"qid": "dev-030", "question": "이번 주말에 서울에 처음 놀러 가는데요, 부모님이랑 초등학생 아이 둘이랑 같이 가서 너무 많이 걷지 않았으면 좋겠고, 날씨가 흐리거나 비가 올 수도 있다고 해서 실내에서 오래 머물 수 있는 곳이면 좋겠어요. 아이들이 역사나 과학에 관심이 많아서 직접 만져 보고 체험할 수 있는 전시가 있으면 더 좋고, 입장료는 되도록 무료이거나 저렴했으면 합니다. 숙소는 종로 쪽이라 지하철로 30분 안에 갈 수 있으면 좋겠고, 점심은 근처에서 간단히 먹을 수 있으면 좋겠어요. 혹시 월요일에도 여는 곳이면 일정 짜기가 훨씬 편할 것 같아요. 사람이 너무 붐비지 않는 곳이면 금상첨화이고, 주차는 필요 없어요. 어디가 제일 좋을까요? 추천해 주시면 감사하겠습니다. 가능하면 여러 곳을 묶어서 하루 코스로 알려 주세요.", "pid": "P02170", "name": "갤러리 도올", "grade": 0, "needs_review": false}
